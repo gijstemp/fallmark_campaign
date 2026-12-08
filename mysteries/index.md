@@ -105,7 +105,7 @@ Not everything gets an answer the night you find it. Grouped by where it happene
   </li>
 </ul>
 
-## On the Road
+## Coppervane
 
 <ul class="reveal-list">
   <li class="reveal-item" tabindex="0">
@@ -115,6 +115,11 @@ Not everything gets an answer the night you find it. Grouped by where it happene
       <p>Dunstan heard Dale's full name and asked if he was kin to Old Hob, Kimball Oakleaf. Dale is his great-grandson. Dunstan said he has something Dale might be interested in, and to come and see him.</p>
     </div>
   </li>
+</ul>
+
+## On the Road
+
+<ul class="reveal-list">
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Which healer is the real one?</span>
     <span class="reveal-meta">Session 6</span>
