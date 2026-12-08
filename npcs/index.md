@@ -32,7 +32,7 @@ Grouped by where you met them. See <a href="{{ '/places/' | relative_url }}">Pla
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Dunstan Wray</span>
     <div class="reveal-popout">
-      <p>Runs the Cracked Anvil, Coppervane's one real tavern, and doubles as the town's informal hiring contact. Half-elf, missing two fingers on his left hand, with a different story for how every time someone asks. Ran with a band himself for twenty-some years before settling down. Bought the round when you got back, and already has an opinion about what job suits you next.</p>
+      <p>Runs the Cracked Anvil, Coppervane's one real tavern, and doubles as the town's informal hiring contact. Half-elf, missing two fingers on his left hand, with a different story for how every time someone asks. Ran with a band himself for twenty-some years before settling down. Bought the round when you got back, and already has an opinion about what job suits you next. Took the Firwood Caller's head for the wall over his bar and is throwing the town a party for it. Knew Dale's great-grandfather, Kimball "Old Hob" Oakleaf, and wants a word with Dale.</p>
     </div>
   </li>
   <li class="reveal-item" tabindex="0">

@@ -96,11 +96,25 @@ Not everything gets an answer the night you find it. Grouped by where it happene
       <p>A blind woman, kept better than any other captive, whose word Jack trusts without question. She's intervened at least once in a way that clearly changed how the band's visit to the camp actually went.</p>
     </div>
   </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Jack's colours on Vess's crew</span>
+    <span class="reveal-meta">Session 10</span>
+    <div class="reveal-popout">
+      <p>Of the three men who came up to the ruin, one wore the same colours as the flag in Jack O'Blades' camp. The other two had no markings, but they talked about Vess and the Tallyman. What are Jack's people doing on a Tallyman job?</p>
+    </div>
+  </li>
 </ul>
 
 ## On the Road
 
 <ul class="reveal-list">
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">What Dunstan has for Dale</span>
+    <span class="reveal-meta">Session 10</span>
+    <div class="reveal-popout">
+      <p>Dunstan heard Dale's full name and asked if he was kin to Old Hob, Kimball Oakleaf. Dale is his great-grandson. Dunstan said he has something Dale might be interested in, and to come and see him.</p>
+    </div>
+  </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Which healer is the real one?</span>
     <span class="reveal-meta">Session 6</span>

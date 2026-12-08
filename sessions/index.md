@@ -60,6 +60,12 @@ subtitle: "The story so far"
   <p>Outside the last door the band found a dead man clutching a warning to run, and a journal page that named a "Tallyman" and a woman called Vess, who had called the leucrotta here on purpose. Its last lines were in a shorthand nobody could read, though Dimble had seen it before at the Stitch and Bitch Collective. Kellen threw fire at the guardian inside before anyone else could decide, went down in the fight that followed, and lived with a ruined face. Freddy split the guardian open with one leap, and Kellen pulled a warm black stone off the dais it was guarding. On the way out, with the lantern and the stone in hand, they heard someone outside say that Vess had sent them, and that the Tallyman had to be the one to get what was inside.</p>
 </div>
 
+<div class="session-entry">
+  <h3>Session 10: what the Tallyman was owed</h3>
+  <p class="session-date">12th-13th Meltmonth, 400 AF</p>
+  <p>The band stepped out to meet the crew coming up to the ruin and scared them off, until the questions started. Kellen didn't want anyone walking away with their faces, so nobody did. Dale's handaxe caught the last one running. One of them wore the colours from Jack O'Blades' camp; the other two had talked about Vess and the Tallyman. Back in Coppervane, Dunstan took the Firwood Caller's head, fed the band for free, announced a town party for the next night, and asked Dale if he was kin to Old Hob, Kimball Oakleaf. He was. Dunstan told him to come and see him. Kellen slept so deep that two slaps sent him out a window and then off the roof, and Dunstan woke him over the boiling head. The band went off to Old Yarrow's to get patched up, with the sawmill and the forge still to do.</p>
+</div>
+
 <!--
   Add a new entry above this comment after each session, in this format:
 
