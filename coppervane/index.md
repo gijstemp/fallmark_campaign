@@ -15,7 +15,7 @@ Coppervane is a foothill trade town hard against the Firwood, where the forest g
 
 ## What everyone in town already knows
 
-Two centuries ago, a gnomish device meant for contained use went off in the open. Forty-seven people died, and the tunnel system underneath town took damage that's still argued about today. The site is fenced off at the top of the slope and has been for two hundred years. A memorial wall carries all forty-seven names, renewed every year on the anniversary. Ask anyone in town about the town's history and this is what they'll bring up first, usually within a minute.
+Forty years ago, the Longshaft was the richest mine Coppervane ever had. Then a gnomish device meant for contained use went off down there. Forty-seven people died, half the town lost its savings, and the tunnels under the range took damage that's still argued about today. The mine is fenced off at the top of the slope and has been ever since. A memorial wall carries all forty-seven names, renewed every year on the anniversary. Ask anyone in town about the town's history and this is what they'll bring up first, usually within a minute.
 
 That single day still shapes how the town treats its own gnomish neighbors. The artificers who stayed rather than leave for a bigger city are, whether they'd say so or not, still answering for something none of them did personally.
 
