@@ -39,7 +39,7 @@ Gear with an actual effect, worth remembering you're carrying. Coin, mundane tri
   </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">The Waypost Sealheart</span>
-    <span class="reveal-meta">held by Kellen Riordan, not yet attuned</span>
+    <span class="reveal-meta">held by Kellen Riordan, attuned</span>
     <div class="reveal-popout">
       <p>A fist-sized black stone with color moving under its facets, always warm. Kellen took it from the dais the guardian was protecting. Without attunement it does nothing. Once attuned:</p>
       <p>You have Advantage on saves against being Restrained, Paralyzed or Petrified, and against anything that would banish, imprison or forcibly move you off your plane or location.</p>
@@ -63,9 +63,12 @@ Gear with an actual effect, worth remembering you're carrying. Coin, mundane tri
   </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Bellows' Tooth</span>
-    <span class="reveal-meta">Dale</span>
+    <span class="reveal-meta">Dale, attuned</span>
     <div class="reveal-popout">
-      <p>Dale's great-grandfather Hob's glaive, from Dunstan. An ash haft bound in green copper wire, and a blade that isn't steel: one curved plate of greenish metal with a row of round holes along the spine. It has never rusted or needed sharpening, and it stays a little warm. Swung hard, it ticks like a gear catching. A +1 glaive. It needs attunement, and Dale hasn't attuned to it yet.</p>
+      <p>Dale's great-grandfather Hob's glaive, from Dunstan. An ash haft bound in green copper wire, and a blade that isn't steel: one curved plate of greenish metal with a row of round holes along the spine. It has never rusted or needed sharpening, and it stays a little warm. Swung hard, it ticks like a gear catching. Dale is attuned to it.</p>
+      <p>+1 to attack and damage rolls.</p>
+      <p><strong>The Tick Before the Bite.</strong> Once per long rest, when you roll Initiative, you and every ally within 60 feet who can hear you get Advantage on that roll. The blade gives one loud, dry tick.</p>
+      <p><strong>The Back of the Blade.</strong> Once per combat, you can strike with the back of the glaive as if you had the Topple weapon mastery: on a hit, the target makes a Constitution save (DC 8 + your attack's ability modifier + your Proficiency Bonus) or falls Prone.</p>
     </div>
   </li>
   <li class="reveal-item" tabindex="0">
