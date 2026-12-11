@@ -109,10 +109,38 @@ Not everything gets an answer the night you find it. Grouped by where it happene
 
 <ul class="reveal-list">
   <li class="reveal-item" tabindex="0">
-    <span class="reveal-name">What Dunstan has for Dale</span>
-    <span class="reveal-meta">Session 10</span>
+    <span class="reveal-name">What really happened in the Longshaft?</span>
+    <span class="reveal-meta">Session 11</span>
     <div class="reveal-popout">
-      <p>Dunstan heard Dale's full name and asked if he was kin to Old Hob, Kimball Oakleaf. Dale is his great-grandson. Dunstan said he has something Dale might be interested in, and to come and see him.</p>
+      <p>Everyone in town says a gnomish device went off forty years ago and killed forty-seven people. Tillie Sparkwrench's grandmother designed machines for that mine, and Tillie doesn't seem to think the story is that simple.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Notes in the margin</span>
+    <span class="reveal-meta">Session 11</span>
+    <div class="reveal-popout">
+      <p>Tillie's grandmother's diagram of her machine has comments written on it: that it probably won't work, that it's unstable under load. Kellen saw them, and saw that they hurt her.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Why does the river run into the hill?</span>
+    <span class="reveal-meta">Session 11</span>
+    <div class="reveal-popout">
+      <p>Tillie's old papers show the river was turned into the mountain on purpose. Today it still runs in under a heavy, rusted grate below the mine. Nobody has said why it was done.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">The ground keeps shaking</span>
+    <span class="reveal-meta">Session 11</span>
+    <div class="reveal-popout">
+      <p>Tillie's gauge has been scratching more and more often lately. Something under Coppervane is moving.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Why does the mayor pay the watch?</span>
+    <span class="reveal-meta">Session 11</span>
+    <div class="reveal-popout">
+      <p>The Longshaft has been shut for forty years, but the men at its fence are paid, and Kellen heard it's the mayor paying them.</p>
     </div>
   </li>
 </ul>
@@ -134,6 +162,13 @@ Not everything gets an answer the night you find it. Grouped by where it happene
 ## Figured Out, Eventually
 
 <ul class="reveal-list">
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">What Dunstan had for Dale</span>
+    <span class="reveal-meta">Session 11</span>
+    <div class="reveal-popout">
+      <p>Old Hob's things, kept for decades above the Cracked Anvil: his journal and his glaive, Bellows' Tooth. Dunstan gave both to Dale.</p>
+    </div>
+  </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">"Sealheart"</span>
     <span class="reveal-meta">Session 8, answered in Session 9</span>

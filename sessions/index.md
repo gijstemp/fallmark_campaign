@@ -66,6 +66,12 @@ subtitle: "The story so far"
   <p>The band stepped out to meet the crew coming up to the ruin and scared them off, until the questions started. Kellen didn't want anyone walking away with their faces, so nobody did. Dale's handaxe caught the last one running. One of them wore the colours from Jack O'Blades' camp; the other two had talked about Vess and the Tallyman. Back in Coppervane, Dunstan took the Firwood Caller's head, fed the band for free, announced a town party for the next night, and asked Dale if he was kin to Old Hob, Kimball Oakleaf. He was. Dunstan told him to come and see him. Kellen slept so deep that two slaps sent him out a window and then off the roof, and Dunstan woke him over the boiling head. The band went off to Old Yarrow's to get patched up, with the sawmill and the forge still to do.</p>
 </div>
 
+<div class="session-entry">
+  <h3>Session 11: what Hob left behind</h3>
+  <p class="session-date">13th Meltmonth, 400 AF</p>
+  <p>A day of errands in Coppervane, with a travelling bard named Pip Larkworth following the band everywhere. Perrin Hallow started on the band's board, four names and a crest but no band name yet, and the band handed Quinten Morton's last pay to his brothers along with his knife. Dimble and Dale sat with Corin Ashworth at the Forge shrine, Kellen asked questions at the Longshaft fence, and at Tillie Sparkwrench's workshop Kellen found her grandmother's old diagrams of the mine, with someone else's dismissive notes in the margins. Dunstan gave Dale his great-grandfather's journal and a wrapped glaive, and at dusk Freddy and Kellen looked over the rusted grate where the river runs into the hill. Then the skull went up over the bar, and Pip stood on a bench to sing "The Ballad of Fearless Fred".</p>
+</div>
+
 <!--
   Add a new entry above this comment after each session, in this format:
 

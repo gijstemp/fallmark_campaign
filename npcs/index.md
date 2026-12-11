@@ -32,26 +32,63 @@ Grouped by where you met them. See <a href="{{ '/places/' | relative_url }}">Pla
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Dunstan Wray</span>
     <div class="reveal-popout">
-      <p>Runs the Cracked Anvil, Coppervane's one real tavern, and doubles as the town's informal hiring contact. Half-elf, missing two fingers on his left hand, with a different story for how every time someone asks. Ran with a band himself for twenty-some years before settling down. Bought the round when you got back, and already has an opinion about what job suits you next. Took the Firwood Caller's head for the wall over his bar and is throwing the town a party for it. Knew Dale's great-grandfather, Kimball "Old Hob" Oakleaf, and wants a word with Dale.</p>
+      <p>Runs the Cracked Anvil, Coppervane's one real tavern, and doubles as the town's informal hiring contact. Half-elf, missing two fingers on his left hand, with a different story for how every time someone asks. Ran with a band himself for twenty-some years before settling down. Bought the round when you got back, and already has an opinion about what job suits you next. Took the Firwood Caller's head for the wall over his bar and threw the town a party for it. Knew Dale's great-grandfather, Kimball "Old Hob" Oakleaf, and kept some of Hob's things for decades. He gave them to Dale: a journal and a glaive wrapped in sailcloth.</p>
     </div>
   </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Dinnion Werfer</span>
     <span class="reveal-meta">named, not yet met</span>
     <div class="reveal-popout">
-      <p>Coppervane's mayor, at least on paper. You haven't met him yet, only heard the name from Wendell, who suggested he might be good for a better reward than a miller's savings.</p>
+      <p>Coppervane's mayor, at least on paper. You haven't met him yet, only heard the name from Wendell, who suggested he might be good for a better reward than a miller's savings. Kellen heard at the Longshaft fence that the mayor pays the men who watch it.</p>
     </div>
   </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Maren Coalgrave</span>
     <div class="reveal-popout">
-      <p>Runs one of the Firwood's logging crews. One of her loggers, Quinten Morton, went missing on her watch and was later confirmed dead. His effects are owed back to her.</p>
+      <p>Runs one of the Firwood's logging crews. One of her loggers, Quinten Morton, went missing on her watch and was later confirmed dead. She paid out his last week's wages at the sawmill, and the band passed it on to his brothers.</p>
     </div>
   </li>
   <li class="reveal-item" tabindex="0">
     <span class="reveal-name">Agnes Thistlewood</span>
     <div class="reveal-popout">
       <p>One of the regulars at the Stitch and Bitch Collective, a knot of Coppervane women who gossip, sew, and generally know everyone's business. Sharp-eyed and sharper-tongued. Has taken a noticeable, ongoing interest in Dimble since he first came to the Collective asking after work.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Perrin Hallow</span>
+    <div class="reveal-popout">
+      <p>The blacksmith at Hallow's Forge. Nobody elected him, but most of the town's disputes end up at his anvil. He's making the band's board: four names and a crest with a sunburst, a pine, an oak and a unicorn. He's left a space for the band's name, since nobody has told him what it is.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Peter and Chrisjin Morton</span>
+    <div class="reveal-popout">
+      <p>Quinten Morton's brothers. The band gave them Quinten's belt, his knife and his last week's pay. Peter is the steady one, Chrisjin the angry one. The knife belonged to their great-aunt Celine, who used to tell them she'd fought dragons and walked into barrows. They never believed her.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Corin Ashworth</span>
+    <div class="reveal-popout">
+      <p>The dwarf who keeps the Shrine of the Forge. Quiet, devout, and at peace with his place in the world. He talked with Dimble and Dale about the work of your hands being a kind of prayer.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Tillie Sparkwrench</span>
+    <div class="reveal-popout">
+      <p>A gnome artificer with a cluttered workshop in town. Her grandmother designed machines for the Longshaft, and Tillie still keeps the old papers. She finds it very hard to leave her own house. She's built a gauge that scratches a line on paper whenever the ground shakes, and lately it's been scratching a lot. Dimble helped her improve it and got a sunrod for his trouble.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">The Longshaft watchman</span>
+    <span class="reveal-meta">name not yet given</span>
+    <div class="reveal-popout">
+      <p>One of the men who watch the fence around the old mine. Told Kellen to go home. Let slip that the mayor pays the watch.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Pip Larkworth</span>
+    <div class="reveal-popout">
+      <p>A travelling bard who came to Coppervane with a lute and a cold. Spent a whole day following the band around town "professionally", then stood on a bench at the party to sing "The Ballad of Fearless Fred". He writes everything down.</p>
     </div>
   </li>
 </ul>

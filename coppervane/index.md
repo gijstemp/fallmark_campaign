@@ -27,7 +27,11 @@ The Stitch and Bitch Collective meets above Greave & Daughters, a knot of local 
 
 Maren Coalgrave runs one of the Firwood logging crews that keep the town's timber trade moving. Old Yarrow's Herbs has had a run of ingredients going missing from a locked storeroom, nothing valuable, just odd.
 
-Beyond that, you've mostly passed through: rooftops shrinking behind a departing cart, then the same rooftops again on the way back in. There's more town here than you've seen yet.
+Perrin Hallow's forge is where the town's disputes get settled and where the band's board is being made. Greave & Daughters sells a bit of everything. Maren pays her loggers at the sawmill. Up the hill, Corin Ashworth keeps the Shrine of the Forge, and Tillie Sparkwrench works out of a crowded gnomish workshop full of her grandmother's papers.
+
+At the top of the slope is the Longshaft's fence, with paid men on watch. Below the mine the river runs into the hill under a heavy iron grate, rusted shut.
+
+The Firwood Caller's skull now hangs over the bar at the Cracked Anvil. Not everyone in town is easy about gnomes. Dimble and Dale heard it on the walk down from the shrine.
 
 ## Worth knowing
 

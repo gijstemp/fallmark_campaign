@@ -61,6 +61,27 @@ Gear with an actual effect, worth remembering you're carrying. Coin, mundane tri
       <p>Rolled in an oilskin tube, never used. Only Dimble or Freddy can read it. Ends one poison on a creature, and for an hour gives it Advantage on saves against being Poisoned and Resistance to Poison damage. Dimble used the band's other copy before the guardian fight.</p>
     </div>
   </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Bellows' Tooth</span>
+    <span class="reveal-meta">Dale</span>
+    <div class="reveal-popout">
+      <p>Dale's great-grandfather Hob's glaive, from Dunstan. An ash haft bound in green copper wire, and a blade that isn't steel: one curved plate of greenish metal with a row of round holes along the spine. It has never rusted or needed sharpening, and it stays a little warm. Swung hard, it ticks like a gear catching. A +1 glaive. It needs attunement, and Dale hasn't attuned to it yet.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">Hob's journal</span>
+    <span class="reveal-meta">Dale, 3 of 8 hours read</span>
+    <div class="reveal-popout">
+      <p>Kimball "Old Hob" Oakleaf's journal, from Dunstan. It can't be skimmed: it takes eight hours of quiet reading, an hour at a time and in order, before a fighter is attuned to it. Dale has read three hours. What's in it, he's kept to himself.</p>
+    </div>
+  </li>
+  <li class="reveal-item" tabindex="0">
+    <span class="reveal-name">A sunrod</span>
+    <span class="reveal-meta">Dimble</span>
+    <div class="reveal-popout">
+      <p>From Tillie Sparkwrench, for helping with her tremor gauge. Strike it and it gives bright light for 30 feet and dim light for 30 more, for 4 hours.</p>
+    </div>
+  </li>
 </ul>
 
 <p class="placeholder-note">Updated after anything's found, used up, sold, or given away.</p>
