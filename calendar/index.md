@@ -3,17 +3,32 @@ layout: default
 nav_key: calendar
 permalink: /calendar/
 title: "The Calendar"
-subtitle: "Twelve months, two moons, and where you are right now"
+subtitle: "Twelve months, six-day weeks, two moons, and where you are right now"
 ---
 
 <div class="callout">
 <div class="callout-title">Right now</div>
-It's the <strong>12th of Meltmonth, 400 AF</strong>. The band set out on the 8th, early spring, snow already melting and the roads clear. Four days of story time later, they've outrun a bandit camp and a wolf pack, killed a leucrotta, and gone underground.
+It's <strong>Restday, the 12th of Meltmonth, 400 AF</strong>. The band set out on the 8th, early spring, snow already melting and the roads clear. Four days of story time later, they've outrun a bandit camp and a wolf pack, killed a leucrotta, and gone underground.
 </div>
 
 Fallmark runs on the **Common Reckoning**, a calendar a consortium of Central Plains city-states put together in the early post-Fracturing period so trade and governance would have one shared dating system. It's used almost everywhere now, though plenty of cultures keep their own traditional calendars alongside it for religious or cultural purposes.
 
 The year has 360 days: twelve months, thirty days each. It drifts against the actual solar year by about five days a century, a flaw the consortium acknowledged, promised to fix, and never got around to. Astronomers mind. Nobody else really notices.
+
+## The week
+
+A week is six days, and five weeks make a month. Six goes into thirty evenly, so every month starts on a Kindleday and ends on a Restday, and a date lands on the same day of the week every month. The 15th is always a Hingeday. The 30th is always a Restday. The consortium thought this was the calendar's best feature, and clerks still agree.
+
+| Day | Name | What happens |
+|-----|------|--------------|
+| 1 | **Kindleday** | Forges and hearths are relit and the shops open. By custom, contracts start on a Kindleday. |
+| 2 | **Toilday** | A plain working day. |
+| 3 | **Hingeday** | The middle of the week. Guild boards post new jobs on Hingeday mornings. |
+| 4 | **Reckonday** | Accounts get settled and wages paid. It's named after the Common Reckoning, and debts fall due on it. |
+| 5 | **Marketday** | Market day in any town big enough to have a market. Most trade and travel happens on or around it. |
+| 6 | **Restday** | No contracts signed and little work done. Temples are fullest, and taverns aren't far behind. |
+
+Sailors and farmers mostly ignore the week. Anyone paid wages or bound by a contract can't.
 
 ## The twelve months
 
@@ -36,7 +51,7 @@ The year has 360 days: twelve months, thirty days each. It drifts against the ac
 
 <div class="card">
 <h3>Clearmonth <span class="month-season">Late Spring</span></h3>
-<p>The best month of the year for travel and adventuring work. Guild contract volume peaks. <strong>Notable:</strong> the Reunion Games, the king's own tournament, held over the last five days of the month in Vanthorpe.</p>
+<p>The best month of the year for travel and adventuring work. Guild contract volume peaks.</p>
 </div>
 
 <div class="card">
@@ -46,7 +61,7 @@ The year has 360 days: twelve months, thirty days each. It drifts against the ac
 
 <div class="card">
 <h3>Dustmonth <span class="month-season">Mid Summer</span></h3>
-<p>The driest month. River levels drop, but maritime travel is excellent. <strong>Notable:</strong> the Deepsong (third week), a week-long oral-tradition telling held by the western Deepwater islands, the closest thing the Archipelago has to a formal yearly assembly.</p>
+<p>The driest month. River levels drop, but maritime travel is excellent. <strong>Notable:</strong> the Deepsong (third week, the 13th to the 18th), a week-long oral-tradition telling held by the western Deepwater islands, the closest thing the Archipelago has to a formal yearly assembly.</p>
 </div>
 
 <div class="card">
@@ -85,6 +100,6 @@ The year has 360 days: twelve months, thirty days each. It drifts against the ac
 
 Look up on any clear night and you'll see two of them.
 
-**The Warden** is whole, and keeps a steady thirty-day cycle that the Common Reckoning's own months were calibrated against. On the last night of each month, the 30th, the Warden disappears from the sky entirely. That's also the best night to get a clear look at the **Broken Daughter**, Aethermere's other moon, which doesn't cycle the way a moon should because it's no longer one object. It hangs in pieces, wrapped in a luminous debris field bright enough to glow on its own even when the Warden's gone dark.
+**The Warden** is whole, and keeps a steady thirty-day cycle that the Common Reckoning's own months were calibrated against. On the 30th, the last night of each month and always a Restday, the Warden disappears from the sky entirely. That's also the best night to get a clear look at the **Broken Daughter**, Aethermere's other moon, which doesn't cycle the way a moon should because it's no longer one object. It hangs in pieces, wrapped in a luminous debris field bright enough to glow on its own even when the Warden's gone dark.
 
 See <a href="{{ '/world/' | relative_url }}">The World</a> for more on what the two moons actually mean to the people living under them.
