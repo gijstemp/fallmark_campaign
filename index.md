@@ -3,10 +3,10 @@ layout: default
 nav_key: home
 permalink: /
 title: "The Fracturing"
-subtitle: "A living guide to Aethermere"
+subtitle: "A living guide to Eluamahina"
 ---
 
-Aethermere is four hundred years removed from the night its smaller moon broke apart in the sky and rained down across the land. Everyone alive today grew up in the aftermath. This site is where that world lives, alongside your own story in it, updated as you actually play it.
+Eluamahina is four hundred years removed from the night its smaller moon broke apart in the sky and rained down across the land. Everyone alive today grew up in the aftermath. This site is where that world lives, alongside your own story in it, updated as you actually play it.
 
 <div class="callout">
 <div class="callout-title">New to the table?</div>
@@ -47,7 +47,7 @@ Session Recaps has the story so far. People You've Met, Places You've Been, Copp
   </div>
   <div class="card">
     <h3>The World</h3>
-    <p>Aethermere and the continent of Fallmark, at a glance.</p>
+    <p>Eluamahina and the continent of Fallmark, at a glance.</p>
   </div>
   <div class="card">
     <h3>The Fracturing</h3>
@@ -58,7 +58,7 @@ Session Recaps has the story so far. People You've Met, Places You've Been, Copp
     <p>Twelve months, two moons, and where you are right now.</p>
   </div>
   <div class="card">
-    <h3>Peoples of Aethermere</h3>
+    <h3>Peoples of Eluamahina</h3>
     <p>The cultures you might come from.</p>
   </div>
   <div class="card">

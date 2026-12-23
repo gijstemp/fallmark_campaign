@@ -81,7 +81,7 @@ Sailors and farmers mostly ignore the week. Anyone paid wages or bound by a cont
 
 <div class="card">
 <h3>Coldmonth <span class="month-season">Late Autumn</span></h3>
-<p>The last month of genuinely reasonable travel. Winter preparations begin in earnest. <strong>Notable:</strong> the Long Night (20th), set aside across every culture in Aethermere for remembering the dead.</p>
+<p>The last month of genuinely reasonable travel. Winter preparations begin in earnest. <strong>Notable:</strong> the Long Night (20th), set aside across every culture in Eluamahina for remembering the dead.</p>
 </div>
 
 <div class="card">
@@ -100,6 +100,6 @@ Sailors and farmers mostly ignore the week. Anyone paid wages or bound by a cont
 
 Look up on any clear night and you'll see two of them.
 
-**The Warden** is whole, and keeps a steady thirty-day cycle that the Common Reckoning's own months were calibrated against. On the 30th, the last night of each month and always a Restday, the Warden disappears from the sky entirely. That's also the best night to get a clear look at the **Broken Daughter**, Aethermere's other moon, which doesn't cycle the way a moon should because it's no longer one object. It hangs in pieces, wrapped in a luminous debris field bright enough to glow on its own even when the Warden's gone dark.
+**The Warden** is whole, and keeps a steady thirty-day cycle that the Common Reckoning's own months were calibrated against. On the 30th, the last night of each month and always a Restday, the Warden disappears from the sky entirely. That's also the best night to get a clear look at the **Broken Daughter**, Eluamahina's other moon, which doesn't cycle the way a moon should because it's no longer one object. It hangs in pieces, wrapped in a luminous debris field bright enough to glow on its own even when the Warden's gone dark.
 
 See <a href="{{ '/world/' | relative_url }}">The World</a> for more on what the two moons actually mean to the people living under them.

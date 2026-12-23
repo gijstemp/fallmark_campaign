@@ -3,10 +3,10 @@ layout: default
 nav_key: gods
 permalink: /gods/
 title: "The Unnamed"
-subtitle: "Faith and divine magic in Aethermere"
+subtitle: "Faith and divine magic in Eluamahina"
 ---
 
-The gods of Aethermere are real. They are not people.
+The gods of Eluamahina are real. They are not people.
 
 They're better understood as ten fundamental forces: patterns old enough and vast enough that they form the background frequency of reality itself. They don't watch. They don't judge. They don't have favorites. They simply *are*, and everything that exists resonates against them in one way or another.
 

@@ -6,7 +6,7 @@ title: "Life as a Band"
 subtitle: "What it actually means to be adventurers in this world"
 ---
 
-In Aethermere, adventuring isn't a strange or marginal career. It's a recognized trade with its own culture, gossip, and pecking order, closer to how a legendary knight's household or a master guild company gets talked about than anything modern. Bands earn their name the old way: through witnessed deeds, word of mouth, and the songs and stories that outlast the deed itself.
+In Eluamahina, adventuring isn't a strange or marginal career. It's a recognized trade with its own culture, gossip, and pecking order, closer to how a legendary knight's household or a master guild company gets talked about than anything modern. Bands earn their name the old way: through witnessed deeds, word of mouth, and the songs and stories that outlast the deed itself.
 
 ## How bands form
 

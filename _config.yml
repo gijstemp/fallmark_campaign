@@ -1,5 +1,5 @@
 title: "The Fracturing"
-description: "A living player's guide to Aethermere: world lore, the people of Coppervane, and the story as it happens"
+description: "A living player's guide to Eluamahina: world lore, the people of Coppervane, and the story as it happens"
 author: "Your DM"
 
 # Repo: https://github.com/gijstemp/fallmark_campaign
@@ -56,7 +56,7 @@ nav:
         title: "The Fracturing"
         url: "/fracturing/"
       - key: peoples
-        title: "Peoples of Aethermere"
+        title: "Peoples of Eluamahina"
         url: "/peoples/"
       - key: factions
         title: "Factions"

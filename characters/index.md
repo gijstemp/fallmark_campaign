@@ -34,7 +34,7 @@ Pick one of these three methods to generate your six ability scores:
 
 ## Race and background
 
-Any of the peoples described on the [Peoples of Aethermere]({{ '/peoples/' | relative_url }}) page are fair game. You don't need to justify your choice with a deep backstory. A character who's never thought about their culture's history is just as valid as one who carries it closely. If you want your background to tie into a specific region, faction, or piece of history, this is a great time to ask questions.
+Any of the peoples described on the [Peoples of Eluamahina]({{ '/peoples/' | relative_url }}) page are fair game. You don't need to justify your choice with a deep backstory. A character who's never thought about their culture's history is just as valid as one who carries it closely. If you want your background to tie into a specific region, faction, or piece of history, this is a great time to ask questions.
 
 ## If your character comes from nobility
 

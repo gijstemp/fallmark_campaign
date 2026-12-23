@@ -2,11 +2,11 @@
 layout: default
 nav_key: peoples
 permalink: /peoples/
-title: "Peoples of Aethermere"
+title: "Peoples of Eluamahina"
 subtitle: "Where you're from matters more than what you look like"
 ---
 
-Cultural tension in Aethermere isn't drawn along racial lines. A Deepwater elf and a Verdant Interior elf can find far less common ground than a Deepwater elf and a Deepwater human standing next to them. Where you're from, what your community lived through, and what it lost in the Fragment Wars shapes how the world sees you, far more than your ancestry does.
+Cultural tension in Eluamahina isn't drawn along racial lines. A Deepwater elf and a Verdant Interior elf can find far less common ground than a Deepwater elf and a Deepwater human standing next to them. Where you're from, what your community lived through, and what it lost in the Fragment Wars shapes how the world sees you, far more than your ancestry does.
 
 That doesn't mean the world is free of prejudice. It means prejudice here has a history behind it, not just a shape. Feel free to lean into that when you build your character. A specific grudge or a specific loyalty will always read as more real at the table than a generic racial trait.
 
