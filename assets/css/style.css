@@ -576,6 +576,10 @@ pre { padding: 1rem; overflow-x: auto; }
 
 .reveal-popout p { margin: 0; }
 
+/* Item pictures: beside the text on a wide screen, above it on a phone */
+.reveal-popout::after { content: ""; display: block; clear: both; }
+.reveal-popout .item-art { float: right; width: 42%; height: auto; margin: 0 0 0.75rem 1.25rem; }
+
 .reveal-item:hover .reveal-popout,
 .reveal-item:focus .reveal-popout,
 .reveal-item:focus-within .reveal-popout {
@@ -586,4 +590,5 @@ pre { padding: 1rem; overflow-x: auto; }
 
 @media (max-width: 640px) {
   .reveal-item::after { display: none; }
+  .reveal-popout .item-art { float: none; display: block; width: 100%; max-width: 22rem; margin: 0 auto 0.9rem; }
 }
