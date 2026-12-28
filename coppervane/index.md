@@ -29,7 +29,7 @@ Maren Coalgrave runs one of the Firwood logging crews that keep the town's timbe
 
 Perrin Hallow's forge is where the town's disputes get settled and where the band's board is being made. Greave & Daughters sells a bit of everything. Maren pays her loggers at the sawmill. Up the hill, Corin Ashworth keeps the Shrine of the Forge, and Tillie Sparkwrench works out of a crowded gnomish workshop full of her grandmother's papers.
 
-At the top of the slope is the Longshaft's fence, with paid men on watch. Below the mine the river runs into the hill under a heavy iron grate, rusted shut.
+At the top of the slope is the Longshaft's fence, with paid men on watch. Below it, at the edge of the upper terrace, the river comes out of the hill through a heavy iron grate, rusted shut.
 
 The Firwood Caller's skull now hangs over the bar at the Cracked Anvil. Not everyone in town is easy about gnomes. Dimble and Dale heard it on the walk down from the shrine.
 

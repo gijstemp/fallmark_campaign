@@ -123,10 +123,10 @@ Not everything gets an answer the night you find it. Grouped by where it happene
     </div>
   </li>
   <li class="reveal-item" tabindex="0">
-    <span class="reveal-name">Why does the river run into the hill?</span>
+    <span class="reveal-name">Why does the river run through the hill?</span>
     <span class="reveal-meta">Session 11</span>
     <div class="reveal-popout">
-      <p>Tillie's old papers show the river was turned into the mountain on purpose. Today it still runs in under a heavy, rusted grate below the mine. Nobody has said why it was done.</p>
+      <p>Tillie's old papers show the river was turned into the mountain on purpose. Today it still comes out into town through a heavy, rusted grate in the step below the Uphill Row. Nobody has said why it was done.</p>
     </div>
   </li>
   <li class="reveal-item" tabindex="0">
