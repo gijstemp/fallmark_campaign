@@ -1,0 +1,128 @@
+# Places. `area: coppervane` shows on /coppervane/, `area: beyond` on /places/, grouped by `group`.
+# Player-facing only.
+
+- id: cracked-anvil
+  name: "The Cracked Anvil"
+  area: coppervane
+  note: "tavern and inn"
+  text: |-
+    The town's one real tavern and inn, run by [Dunstan Wray](/npcs/#dunstan-wray), and the closest thing Coppervane has to a hiring hall. A corkboard by the door carries whatever work is going. Dunstan keeps a real, informed opinion about which jobs suit which people, and he'll say so. The [Firwood Caller](/npcs/#firwood-caller)'s skull now hangs over the bar.
+
+- id: stitch-and-bitch
+  name: "The Stitch and Bitch Collective"
+  area: coppervane
+  note: "above Greave & Daughters"
+  text: |-
+    A knot of local women who sew, gossip, and know more about the town's business than anyone would guess from the outside. One of the regulars, [Agnes Thistlewood](/npcs/#agnes-thistlewood), is where Dimble first heard about the [Ashgrove Mill](/places/#ashgrove-mill) job.
+
+- id: greave-and-daughters
+  name: "Greave & Daughters"
+  area: coppervane
+  note: "shop"
+  text: |-
+    Sells a bit of everything. The [Stitch and Bitch Collective](/coppervane/#stitch-and-bitch) meets upstairs.
+
+- id: old-yarrows
+  name: "Old Yarrow's Herbs"
+  area: coppervane
+  note: "healing and herbs"
+  text: |-
+    Where the band went to get patched up after the Firwood. It has had a run of ingredients going missing from a locked storeroom, nothing valuable, just odd.
+
+- id: hallows-forge
+  name: "Hallow's Forge"
+  area: coppervane
+  note: "blacksmith"
+  text: |-
+    [Perrin Hallow](/npcs/#perrin-hallow)'s forge, where the town's disputes get settled and where the band's board was made.
+
+- id: sawmill
+  name: "The sawmill"
+  area: coppervane
+  note: "timber"
+  text: |-
+    [Maren Coalgrave](/npcs/#maren-coalgrave) runs one of the Firwood logging crews that keep the town's timber trade moving, and pays her loggers here.
+
+- id: shrine-of-the-forge
+  name: "The Shrine of the Forge"
+  area: coppervane
+  note: "up the hill"
+  text: |-
+    Kept by [Corin Ashworth](/npcs/#corin-ashworth). Not everyone in town is easy about gnomes. Dimble and Dale heard it on the walk down from here.
+
+- id: sparkwrenchs-workshop
+  name: "Sparkwrench's workshop"
+  area: coppervane
+  note: "gnomish workshop"
+  text: |-
+    [Tillie Sparkwrench](/npcs/#tillie-sparkwrench) works here, in a crowded room full of her grandmother's papers. Her gauge scratches a line every time the ground shakes.
+
+- id: longshaft-fence
+  name: "The Longshaft fence"
+  area: coppervane
+  note: "top of the slope"
+  text: |-
+    The old mine is fenced off, with paid men on watch. The band hasn't been past it.
+
+- id: river-grate
+  name: "The river grate"
+  area: coppervane
+  note: "edge of the upper terrace"
+  text: |-
+    The river comes out of the hill here through a heavy iron grate, rusted shut. There's no lock on it.
+
+- id: ashgrove-mill
+  name: "Ashgrove Mill"
+  area: beyond
+  group: "On the mill road"
+  text: |-
+    [Wendell Ashgrove](/npcs/#wendell-ashgrove)'s mill, on the same road as the [Furrow Farm](/places/#furrow-farm). The band's first job was here: rats in the wheel pit, a jammed gear, and something else hiding in the debris. The wheel turns again. One look at the millrace from the sluice gate still doesn't add up.
+
+- id: furrow-farm
+  name: "The Furrow Farm"
+  area: beyond
+  group: "The Firwood"
+  text: |-
+    A farm on the Firwood's edge, run by a man named [Alden Furrow](/npcs/#alden-furrow). Twelve chickens went missing here over two weeks, which turned out to be the work of two pixies, [Bee and Bramble](/npcs/#bee-and-bramble), living in a small fey pocket hidden at the farm's old fence post. The chase ended peacefully, and the band spent a night inside the pocket itself, a place with its own stream and its own light, cut off cleanly at the border.
+
+- id: logging-trails
+  name: "The logging trails"
+  area: beyond
+  group: "The Firwood"
+  text: |-
+    Where [Maren Coalgrave](/npcs/#maren-coalgrave)'s crews work. One of her loggers, [Quinten Morton](/npcs/#quinten-morton), went missing overnight here, and the search for him is what first led the band deep enough into the Firwood to find real trouble.
+
+- id: leucrottas-den
+  name: "The leucrotta's den"
+  area: beyond
+  group: "The Firwood"
+  text: |-
+    Tracked by blood after a night fight in the fog, this is where the band confirmed [Quinten Morton](/npcs/#quinten-morton)'s death and later held their ground through a long night against a wolf pack and the wounded [leucrotta](/npcs/#firwood-caller) both. The pack didn't survive it. The leucrotta did, barely, and came back here to die the next day.
+
+- id: ruin
+  name: "The ruin under the boulders"
+  area: beyond
+  group: "The Firwood"
+  text: |-
+    North of the den, where the fog comes from. Under the rubble is cut stone and a short stair down into something old and buried. Inside: an antechamber full of leaf-litter and twig blights, a side room caved in almost to nothing, a round chamber of carved script around a basin of still, glowing water, and a corridor that floods, with darts in the walls and three dials under the water. Past that, a vast round vault where a guardian of root and old armor stood watch over a warm stone dais. The band put it down and took the stone from the dais. Off to one side is a small, dry room that hadn't been touched in centuries, where a lantern was still burning. Nobody can read the carvings.
+
+- id: bandit-camp
+  name: "A bandit camp, somewhere deep in the wood"
+  area: beyond
+  group: "The Firwood"
+  text: |-
+    Hidden well off any trail the band could retrace on their own. Run by a masked bandit leader named [Jack O'Blades](/npcs/#jack-oblades), commanding a company large enough that fighting through it outright was never a realistic option. The band left owing him a standing debt instead, on his terms, collected whenever he decides the time's right.
+
+- id: willowmere
+  name: "Willowmere"
+  area: beyond
+  group: "Ahead, Not Yet Visited"
+  text: |-
+    A farming village roughly a day out, where a runner arrived in Coppervane asking for outside help: missing livestock, a blighted orchard, and a stolen infant. The reeve's own men went to investigate and haven't reported back. The band hasn't reached it yet.
+
+- id: hollowick
+  name: "Hollowick"
+  area: beyond
+  group: "Ahead, Not Yet Visited"
+  text: |-
+    A town further up the road, mentioned secondhand more than once. Not yet visited.

@@ -1,0 +1,19 @@
+{%- assign s = include.session -%}
+<details class="session" id="session-{{ s.number }}">
+<summary>
+<h2 class="session-title">Session {{ s.number }}: {{ s.title }}</h2>
+<span class="session-date">{{ s.date }}</span>
+<span class="session-recap">{% include linked.html text=s.recap inline=true %}</span>
+<span class="session-cue"></span>
+</summary>
+<div class="session-facts">
+{% include facts.html title="What happened" list=s.happened %}
+{% include facts.html title="What you learned" list=s.learned %}
+{% include facts.html title="What you gained" list=s.gained %}
+{% include facts.html title="Left open" list=s.opened %}
+{% include chips.html label="People" ids=s.people data=site.data.people page="/npcs/" %}
+{% include chips.html label="Places" ids=s.places data=site.data.places page="/places/" %}
+{% include chips.html label="Items" ids=s.items data=site.data.items page="/items/" %}
+{% include chips.html label="Mysteries" ids=s.mysteries data=site.data.mysteries page="/mysteries/" %}
+</div>
+</details>

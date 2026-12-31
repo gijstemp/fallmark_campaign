@@ -1,0 +1,1 @@
+{% if include.ids %}<p class="chips"><span class="chips-label">{{ include.label }}</span> {% for id in include.ids %}{% assign t = include.data | where: "id", id | first %}{% assign to = include.page %}{% if t.area == 'coppervane' %}{% assign to = '/coppervane/' %}{% endif %}<a href="{{ to | relative_url }}#{{ id }}">{{ t.name }}</a> {% endfor %}</p>{% endif %}

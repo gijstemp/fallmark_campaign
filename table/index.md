@@ -39,7 +39,8 @@ These are mostly carried over from the last campaign. They worked, so we're keep
 
 - **Lower initiative.** Any player can choose to lower their initiative in combat. Once changed, that's your initiative for the rest of that fight.
 - **Flanking.** Two creatures on opposite sides of, and adjacent to, a single target count as flanking it. Either one can spend their reaction to give the other a +2 bonus on its next attack against that target.
-- **Exhaustion.** Each level of exhaustion gives you a -2 penalty on saves, checks, and attack rolls.
+- **Surprise.** If you're surprised, you roll initiative with disadvantage. You don't lose your turn.
+- **Exhaustion.** Each level of exhaustion gives you a -2 penalty on saves, checks, and attack rolls, and takes 5 ft. off your speed.
 - **0 HP.** At 0 HP you're dying: you can still crawl up to 5 feet, but you can't stand up or take normal actions. Death saves work as usual. Dropping to 0 HP also gives you 1 level of exhaustion. A long rest removes 1 level of exhaustion, a genuinely comfortable long rest (a real bed, somewhere safe) removes 2.
 - **Lingering injuries.** If you drop to 0 HP, or take a single hit for more than half your max HP, you roll on the injury table, automatically, no save to avoid it. These heal with a week of low-level healing magic, or a single casting of a 6th-level or higher healing spell.
 - **Potion use.** Drinking a healing potion, or feeding one to someone else, can be an action or a bonus action. An action gets the potion's full healing, a bonus action means rolling for it instead.

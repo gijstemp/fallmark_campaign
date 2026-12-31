@@ -1,0 +1,160 @@
+# People the band has met. Shown on /npcs/, grouped by `group` in the order the groups first appear.
+# Player-facing only. `note` is the small text beside the name. Link other entries as [name](/npcs/#id).
+
+- id: della-ashgrove
+  name: "Della Ashgrove"
+  group: "Coppervane"
+  text: |-
+    The miller's daughter. Rode into Coppervane at dawn looking for anyone willing to swing a weapon, and found you. Warm toward the band after Session 1. Went quiet in a very specific way when something called out in the Firwood on the ride home, quieter than her explanation accounted for.
+
+- id: wendell-ashgrove
+  name: "Wendell Ashgrove"
+  group: "Coppervane"
+  text: |-
+    [Della](/npcs/#della-ashgrove)'s father, and the miller. Genuinely frightened of whatever was jamming his mill wheel, genuinely grateful once it wasn't a problem anymore. Paid what he had, eighteen copper pieces total, fed you well to make up the difference, and pointed you toward Coppervane's mayor for a better reward.
+
+- id: cobb
+  name: "Cobb"
+  group: "Coppervane"
+  text: |-
+    Works the mill. Wouldn't go near the wheel pit before you cleared it, and turned out to have good reason. Superstitious, and right.
+
+- id: dunstan-wray
+  name: "Dunstan Wray"
+  group: "Coppervane"
+  text: |-
+    Runs the [Cracked Anvil](/coppervane/#cracked-anvil), Coppervane's one real tavern, and doubles as the town's informal hiring contact. Half-elf, missing two fingers on his left hand, with a different story for how every time someone asks. Ran with a band himself for twenty-some years before settling down. Bought the round when you got back, and already has an opinion about what job suits you next. Took the [Firwood Caller](/npcs/#firwood-caller)'s head for the wall over his bar and threw the town a party for it. Knew Dale's great-grandfather, Kimball "Old Hob" Oakleaf, and kept some of Hob's things for decades. He gave them to Dale: a journal and a glaive wrapped in sailcloth.
+
+- id: dinnion-werfer
+  name: "Dinnion Werfer"
+  group: "Coppervane"
+  note: "named, not yet met"
+  text: |-
+    Coppervane's mayor, at least on paper. You haven't met him yet, only heard the name from [Wendell](/npcs/#wendell-ashgrove), who suggested he might be good for a better reward than a miller's savings. Kellen heard at the [Longshaft fence](/coppervane/#longshaft-fence) that the mayor pays the men who watch it.
+
+- id: maren-coalgrave
+  name: "Maren Coalgrave"
+  group: "Coppervane"
+  text: |-
+    Runs one of the Firwood's logging crews. One of her loggers, [Quinten Morton](/npcs/#quinten-morton), went missing on her watch and was later confirmed dead. She paid out his last week's wages at the [sawmill](/coppervane/#sawmill), and the band passed it on to his brothers.
+
+- id: agnes-thistlewood
+  name: "Agnes Thistlewood"
+  group: "Coppervane"
+  text: |-
+    One of the regulars at the [Stitch and Bitch Collective](/coppervane/#stitch-and-bitch), a knot of Coppervane women who gossip, sew, and generally know everyone's business. Sharp-eyed and sharper-tongued. Has taken a noticeable, ongoing interest in Dimble since he first came to the Collective asking after work.
+
+- id: perrin-hallow
+  name: "Perrin Hallow"
+  group: "Coppervane"
+  text: |-
+    The blacksmith at [Hallow's Forge](/coppervane/#hallows-forge). Nobody elected him, but most of the town's disputes end up at his anvil. He made the band's board: four names and a crest with a sunburst, a pine, an oak and a unicorn. He's left a space for the band's name, since nobody has told him what it is.
+
+- id: morton-brothers
+  name: "Peter and Chrisjin Morton"
+  group: "Coppervane"
+  text: |-
+    [Quinten Morton](/npcs/#quinten-morton)'s brothers. The band gave them Quinten's belt, his knife and his last week's pay. Peter is the steady one, Chrisjin the angry one. The knife belonged to their great-aunt Celine, who used to tell them she'd fought dragons and walked into barrows. They never believed her.
+
+- id: corin-ashworth
+  name: "Corin Ashworth"
+  group: "Coppervane"
+  text: |-
+    The dwarf who keeps the [Shrine of the Forge](/coppervane/#shrine-of-the-forge). Quiet, devout, and at peace with his place in the world. He talked with Dimble and Dale about the work of your hands being a kind of prayer.
+
+- id: tillie-sparkwrench
+  name: "Tillie Sparkwrench"
+  group: "Coppervane"
+  text: |-
+    A gnome artificer with [a cluttered workshop](/coppervane/#sparkwrenchs-workshop) in town. Her grandmother designed machines for the Longshaft, and Tillie still keeps the old papers. She finds it very hard to leave her own house. She's built a gauge that scratches a line on paper whenever the ground shakes, and lately it's been scratching a lot. Dimble helped her improve it and got a [sunrod](/items/#sunrod) for his trouble.
+
+- id: longshaft-watchman
+  name: "The Longshaft watchman"
+  group: "Coppervane"
+  note: "name not yet given"
+  text: |-
+    One of the men who watch the fence around the old mine. Told Kellen to go home. Let slip that the mayor pays the watch.
+
+- id: pip-larkworth
+  name: "Pip Larkworth"
+  group: "Coppervane"
+  text: |-
+    A travelling bard who came to Coppervane with a lute and a cold. Spent a whole day following the band around town "professionally", then stood on a bench at the party to sing "The Ballad of Fearless Fred". He writes everything down.
+
+- id: wren-ashfoot
+  name: "Wren Ashfoot"
+  group: "The Firwood"
+  text: |-
+    A Warden of the Old Growth, found the band in a quiet glade while they tracked the voice calling out from the trees. Warned them off a dangerous Waking rather than risk it, then fought alongside them anyway when they went in regardless. Identified the [Firwood Caller](/npcs/#firwood-caller) outright as a leucrotta and explained how to actually track one.
+
+- id: firwood-caller
+  name: "The Firwood Caller"
+  group: "The Firwood"
+  note: "a leucrotta, dead"
+  text: |-
+    The thing behind the voices in the trees since session one. Mimicked the sound of the missing and the dead, including [Quinten Morton](/npcs/#quinten-morton)'s own voice calling for help well after his death. Fought twice and fled twice. In session eight it dragged itself back to its den and died there, calling out in all its stolen voices at once. Dale killed it and took the head.
+
+- id: quinten-morton
+  name: "Quinten Morton"
+  group: "The Firwood"
+  note: "dead"
+  text: |-
+    One of [Maren Coalgrave](/npcs/#maren-coalgrave)'s loggers. He vanished from camp one night, and the [leucrotta](/npcs/#firwood-caller) went on calling in his voice for days. The band found what was left of him in its den and brought his belt and knife home to his brothers.
+
+- id: bee-and-bramble
+  name: "Bee and Bramble"
+  group: "The Firwood"
+  note: "pixies, the Furrow Farm"
+  text: |-
+    The actual culprits behind the [Furrow Farm](/places/#furrow-farm)'s missing chickens. Not hostile once caught, happy to trade, and generous with what they'd stashed away.
+
+- id: alden-furrow
+  name: "Alden Furrow"
+  group: "The Firwood"
+  text: |-
+    Owns the farm on the Firwood's edge where the chicken mystery played out. The band left without ever collecting payment or telling him what actually happened.
+
+- id: jack-oblades
+  name: "Jack O'Blades"
+  group: "A Bandit Camp, Deep in the Wood"
+  text: |-
+    Leads a large, well-organized bandit company from a hidden camp somewhere deep in the Firwood. Never seen without a plain white mask, carries an unhurried, faintly wrong stillness that reads as unsettling before anyone can say why. Cold and mercurial, capable of mutilating someone mid-sentence with no real change in tone, and genuinely, visibly impressed by anyone who shows both strength and restraint. The band spared his champion rather than finish him, which earned a real offer to join his company. They declined, and now owe him a debt instead.
+
+- id: boris-tuskbreaker
+  name: "Boris Tuskbreaker"
+  group: "A Bandit Camp, Deep in the Wood"
+  text: |-
+    [Jack](/npcs/#jack-oblades)'s undefeated champion, until the band fought and beat him. Spared rather than finished, which is what actually impressed Jack enough to make his offer.
+
+- id: seeress
+  name: "The camp's seeress"
+  group: "A Bandit Camp, Deep in the Wood"
+  note: "unnamed"
+  text: |-
+    A blind woman the bandits keep close and treat better than any other captive. [Jack](/npcs/#jack-oblades) trusts her reads on people completely. She's the one who suggested testing the band against [Boris](/npcs/#boris-tuskbreaker) rather than simply selling them off, a choice that's steered events more than once.
+
+- id: lennard
+  name: "Lennard"
+  group: "A Bandit Camp, Deep in the Wood"
+  text: |-
+    One of [Jack](/npcs/#jack-oblades)'s bandits. Lost a thumb to Jack's own blade for talking back during questioning, delivered with no ceremony at all.
+
+- id: jebridah
+  name: "Jebridah"
+  group: "On the Road"
+  text: |-
+    A traveling herbalist met on the road toward [Willowmere](/places/#willowmere). Temporarily restored sight to one of Freddy's blinded eyes, a fix that won't hold past a week without real treatment. Confidently named Young Yvonne, not Old Olga, as the real power near Willowmere, a claim nobody's had a chance to check yet.
+
+- id: dead-man
+  name: "The dead man at the door"
+  group: "In the Ruin Under the Boulders"
+  note: "name unknown"
+  text: |-
+    Found face down outside the guardian's chamber, weeks dead, one arm reaching back toward the way out. He carried an alchemist's kit, a scrawled note reading "guardian beware. RUN!", a button tied off in an odd knot, and a journal page. The page says he worked for someone he called the [Tallyman](/mysteries/#tallyman), drawing something out of [the ruin](/places/#ruin), and that he refused to go back a third time.
+
+- id: voice-outside
+  name: "The voice outside"
+  group: "In the Ruin Under the Boulders"
+  note: "three men, dead"
+  text: |-
+    Heard from just outside the boulders as the band was leaving. Whoever it was said [Vess](/mysteries/#vess) had sent them to check on the fog and [the ruin](/places/#ruin), and that the [Tallyman](/mysteries/#tallyman) has to be the one to get what's inside. In session ten the band stepped out and found three men. None of them left. One wore the colours from [Jack O'Blades](/npcs/#jack-oblades)' camp.

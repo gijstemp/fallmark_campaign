@@ -6,7 +6,7 @@ title: "The World"
 subtitle: "Eluamahina, at a glance"
 ---
 
-Eluamahina is a large world that hosts a large number of continents, one of them being Fallmark, and a scattering of islands that orbit it as much culturally as geographically. Fallmark is large enough that crossing it corner to corner takes the better part of two months on foot, even on good roads. Nobody actually makes that trip. Real journeys follow the roads and rivers between the places that matter.
+As far as anyone knows, Eluamahina has one continent. That's Fallmark, with a scattering of islands off its coast that belong to it as much culturally as geographically. It's large enough that crossing it corner to corner takes the better part of two months on foot, even on good roads. Nobody actually makes that trip. Real journeys follow the roads and rivers between the places that matter.
 
 <div class="map-frame">
   <img src="{{ '/assets/images/world-map.jpg' | relative_url }}" alt="Map of Fallmark">
@@ -48,6 +48,6 @@ Your own home fiefdom, the Fellstone March, is held by House Varn, a well-liked,
 
 ## Your story starts small
 
-You won't begin in a great capital city. Your band forms in Coppervane, a modest timber-and-trade town in the Central Plains, hard against the Ironpeak's western foothills. It's the kind of place with one real tavern, a handful of shops, and a population who all know each other's business, which means, for better or worse, they'll know yours too before long.
+You won't begin in a great capital city. Your band forms in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>, a modest timber-and-trade town in the Central Plains, hard against the Ironpeak's western foothills. It's the kind of place with one real tavern, a handful of shops, and a population who all know each other's business, which means, for better or worse, they'll know yours too before long.
 
 The wider world (its great cities, its powerful factions, its oldest mysteries) is out there waiting. You'll get to it. Everyone starts somewhere smaller.

@@ -9,10 +9,9 @@
   <p class="site-banner-tagline">{{ site.description }}</p>
 </header>
 
-<input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
-<label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span><span></span><span></span></label>
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
 
-<nav class="site-nav">
+<nav class="site-nav" id="site-nav" aria-label="Main">
   <ul>
     {% for item in site.nav %}
       {% if item.children %}
@@ -21,12 +20,12 @@
           {% if page.nav_key == child.key %}{% assign group_active = true %}{% endif %}
         {% endfor %}
         <li class="has-dropdown">
-          <span class="nav-group-title{% if group_active %} active{% endif %}" tabindex="0">{{ item.title }}</span>
+          <button type="button" class="nav-group-title{% if group_active %} active{% endif %}" aria-expanded="false">{{ item.title }}</button>
           <ul class="dropdown">
             {% for child in item.children %}
               <li>
                 <a href="{{ child.url | relative_url }}"
-                   class="{% if page.nav_key == child.key %}active{% endif %}">{{ child.title }}</a>
+                   {% if page.nav_key == child.key %}class="active" aria-current="page"{% endif %}>{{ child.title }}</a>
               </li>
             {% endfor %}
           </ul>
@@ -34,7 +33,7 @@
       {% else %}
         <li>
           <a href="{{ item.url | relative_url }}"
-             class="{% if page.nav_key == item.key %}active{% endif %}">{{ item.title }}</a>
+             {% if page.nav_key == item.key %}class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
         </li>
       {% endif %}
     {% endfor %}

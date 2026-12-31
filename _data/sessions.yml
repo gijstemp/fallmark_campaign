@@ -1,0 +1,297 @@
+# One entry per session, oldest first. The page shows the newest at the top.
+# `recap` is the short retelling. Everything below it is the dry version that opens when the recap is
+# clicked: what happened, learned, gained and left open, one plain fact per line.
+# `people`, `places`, `items` and `mysteries` hold ids from the other data files. They make the links
+# at the bottom of the session and the "Seen in" links on those pages.
+# Player-facing only. Leave out anything the party hasn't seen or been told, and anything one
+# character is keeping from the others.
+
+- number: 1
+  title: "what the millwheel woke"
+  date: "8th Meltmonth, 400 AF"
+  recap: |-
+    A miller's daughter named Della hired four strangers off the street to clear a jam at Ashgrove Mill. What should have been a rat problem turned into something else entirely: a creature that had been hiding in the debris the whole time, waiting for someone to disturb it. It didn't survive the encounter. Neither did the quiet ride home, once something in the Firwood called out from the trees and Della went pale enough to worry about.
+  happened:
+    - "[Della Ashgrove](/npcs/#della-ashgrove) hired the band in Coppervane to clear a jammed wheel at [Ashgrove Mill](/places/#ashgrove-mill). Dimble had already heard about the job through the [Stitch and Bitch Collective](/coppervane/#stitch-and-bitch)."
+    - "The band killed the giant rats in the wheel pit and freed the gear. Dale did most of the damage."
+    - "A choker hiding in the gear debris grabbed Kellen and Freddy at the same time. Dimble tore it off the ceiling and Dale cut it in two."
+    - "From the sluice gate, some of the band saw the millrace run far past where the mill grounds end."
+    - "The band stayed for stew and ale with [Wendell](/npcs/#wendell-ashgrove) and [Cobb](/npcs/#cobb)."
+    - "On the ride home something called out of the Firwood. Della won't travel that road after dark."
+    - "[Dunstan Wray](/npcs/#dunstan-wray) stood the band a round at the [Cracked Anvil](/coppervane/#cracked-anvil)."
+  learned:
+    - "Loggers sometimes hear their own name called from the trees, or the voice of a lost friend."
+    - "Coppervane has a mayor, [Dinnion Werfer](/npcs/#dinnion-werfer), who might pay better than a miller."
+    - "A farmer's chickens are vanishing. Most people blame foxes. The farmer doesn't."
+    - "[Tillie Sparkwrench](/npcs/#tillie-sparkwrench) and someone called Borgrim are in a long-running squabble."
+  gained:
+    - "18 copper pieces, all the mill could pay, and dinner."
+  opened:
+    - "What calls from the Firwood? *Answered in session 5.*"
+    - "Why does the millrace look longer than it is?"
+  people: [della-ashgrove, wendell-ashgrove, cobb, dunstan-wray]
+  places: [ashgrove-mill, cracked-anvil]
+  mysteries: [millrace, voice-in-trees]
+
+- number: 2
+  title: "what the fence post remembers"
+  date: "9th Meltmonth, 400 AF"
+  recap: |-
+    Quinten Morton, one of Maren Coalgrave's loggers, went missing from camp overnight. His brother swore he heard something big moving nearby, then Quinten's own voice calling out from past the treeline. The search turned up an uprooted tree, a disturbed camp, and a strange mix of tracks leading toward the Furrow Farm, where a wasp nest turned out to be the more immediate problem.
+  happened:
+    - "The band hadn't paid for their rooms. [Dunstan](/npcs/#dunstan-wray) folded the debt into a job for [Maren Coalgrave](/npcs/#maren-coalgrave), whose logger [Quinten Morton](/npcs/#quinten-morton) was missing."
+    - "Quinten's brother told them about the night he vanished. Something big moved near the camp, then Quinten's own voice called from past the treeline."
+    - "At the camp they found an uprooted tree, a bedroll dragged a foot and a half, and mixed tracks from paws and hooves."
+    - "They followed the tracks to the [Furrow Farm](/places/#furrow-farm) and met [Alden Furrow](/npcs/#alden-furrow) and his father. The henhouse showed them nothing."
+    - "They cleared the farm's giant wasp nest. A sting dropped Kellen to 0 hit points, Dimble stabilized him, and Dale finished the last wasps."
+    - "They planned a stakeout for the night, with Dimble and Kellen's familiar in the henhouse as chickens and everyone else in the hay."
+  learned:
+    - "Something in the Firwood was using Quinten's voice."
+    - "The band's guess was a rider with hounds. *It wasn't.*"
+  gained:
+    - "The room debt, settled."
+  opened:
+    - "What happened to Quinten? *Answered in session 6.*"
+    - "What is taking the chickens? *Answered in session 3.*"
+  people: [dunstan-wray, maren-coalgrave, morton-brothers, alden-furrow]
+  places: [cracked-anvil, logging-trails, furrow-farm]
+  mysteries: [voice-in-trees]
+
+- number: 3
+  title: "borrowed feathers"
+  date: "9th-10th Meltmonth, 400 AF"
+  recap: |-
+    A stakeout at the Furrow Farm's henhouse revealed the real culprits behind the missing chickens: two pixies, Bee and Bramble, who turned out to be far more interested in trading than fighting. The band spent the night in a small fey pocket at the farm's old fence post. The next day, following a "wolves" lead the pixies pointed them toward, they were ambushed deep in the Firwood by a large, organized bandit company.
+  happened:
+    - "During the stakeout, the old fence post pulled at Dimble and at Kellen's familiar."
+    - "Two pixies, [Bee and Bramble](/npcs/#bee-and-bramble), charmed them both and flew off with them. The band ran them down."
+    - "Kellen talked to the pixies in Sylvan, and they led the band to a small fey glade where the stolen chickens were. Some had grown huge."
+    - "The pixies were planning a prank on the farmer. The band told them to bring the chickens back one at a time, smallest first."
+    - "The band slept in the glade. Kellen, Freddy and Dimble let the magic in and each grew two inches. Dale didn't."
+    - "They left without telling [Alden](/npcs/#alden-furrow) anything or collecting their pay."
+    - "Looking for wolves the pixies had mentioned, they walked into an ambush. A rope trap hoisted Freddy into a tree, and hooded archers surrounded them."
+  learned:
+    - "The chicken thieves were pixies."
+    - "The pixies feel the fence post pull too, and don't know why."
+  gained:
+    - "A sensory-link ribbon, from the pixies' stash."
+    - "A jar of [pixie dust](/items/#pixie-dust), traded for a wooden pixie doll Dale carved."
+  opened:
+    - "What is wrong with the fence post?"
+    - "Alden still hasn't been told what happened."
+  people: [alden-furrow, bee-and-bramble]
+  places: [furrow-farm]
+  items: [sensory-link-ribbon, pixie-dust]
+  mysteries: [fence-post]
+
+- number: 4
+  title: "what the seeress whispered"
+  date: "10th Meltmonth, 400 AF"
+  recap: |-
+    Marched into the bandit camp and interrogated, the band was made to prove themselves against the camp's undefeated champion, Boris Tuskbreaker, on the word of the camp's blind seeress. They won, and chose to spare him rather than finish the job, which impressed the camp's masked leader, Jack O'Blades, enough to offer them a place in his company. They declined, and left owing him a debt instead, to be collected on his own schedule.
+  happened:
+    - "The bandits took the band's weapons, hooded them, and marched them to a hidden camp."
+    - "[Jack O'Blades](/npcs/#jack-oblades) cut off [Lennard](/npcs/#lennard)'s thumb for bringing strangers so close. When Freddy talked back, Jack cut off Freddy's ring finger."
+    - "Jack gave them a choice between captivity and a test of strength. They took the test."
+    - "They fought Jack's champion, [Boris Tuskbreaker](/npcs/#boris-tuskbreaker), who turned out to be a wereboar, and beat him. One of Kellen's fire bolts went wide and hit Jack."
+    - "They could have killed Boris and chose not to."
+    - "Jack offered them a place in his company. They said no, and he let them go where he'd caught them."
+  learned:
+    - "The camp is large, well organized and hard to find."
+    - "Jack trusts the word of [the camp's blind seeress](/npcs/#seeress). She suggested the test."
+  gained:
+    - "A debt to Jack, which he'll collect when he likes."
+  opened:
+    - "When will Jack collect, and what will he want?"
+    - "What is behind the mask?"
+  people: [jack-oblades, boris-tuskbreaker, seeress, lennard]
+  places: [bandit-camp]
+  mysteries: [mask, seeress-steers]
+
+- number: 5
+  title: "what called from the trees"
+  date: "10th Meltmonth, 400 AF"
+  recap: |-
+    Following the voice that had been calling out across the Firwood since session two, the band was found in a quiet glade by Wren Ashfoot, a Warden of the Old Growth, who warned them off a dangerous Waking rather than risk it. They fought it anyway. The creature behind the voice was confirmed as a leucrotta, a predator skilled at mimicking the sound of the missing and the dead.
+  happened:
+    - "The band followed the voice to a quiet glade and met [Wren Ashfoot](/npcs/#wren-ashfoot), a Warden of the Old Growth."
+    - "An owlbear and two giant spiders attacked. Wren told the band to run. They stayed."
+    - "Freddy swore his oath mid-fight and landed a huge smite. The owlbear's feathers fell away, and under them it was wood."
+    - "The owlbear raked Freddy across both eyes and dropped him. The band brought him back and killed it, but he was blind."
+    - "Wren couldn't join the hunt. The band headed for the road to find someone who could help Freddy."
+  learned:
+    - "The voice belongs to a [leucrotta](/npcs/#firwood-caller), and Wren explained how to track one."
+    - "A Waking is wildlife pushed past what it should be. The Wardens watch for them, and this stretch has had more of them lately."
+    - "Old Olga, out near [Willowmere](/places/#willowmere), might be able to heal eyes."
+    - "The band told Wren about [Jack O'Blades](/npcs/#jack-oblades)' camp, and she was very interested."
+  opened:
+    - "What was the owlbear, really?"
+  people: [wren-ashfoot]
+  mysteries: [wooden-owlbear, voice-in-trees]
+
+- number: 6
+  title: "what the fog remembers"
+  date: "10th-11th Meltmonth, 400 AF"
+  recap: |-
+    On the road, a traveling herbalist named Jebridah temporarily restored sight to one of Freddy's blinded eyes, a fix that won't last the week, and offered an unconfirmed claim about who actually holds power near Willowmere. The band then turned back to hunt the leucrotta directly, fighting it overnight in a thickening fog before tracking it by blood to its den the next morning, where Quinten Morton's remains confirmed what had happened to him.
+  happened:
+    - "On the road, a herbalist named [Jebridah](/npcs/#jebridah) gave Freddy some of his sight back with a poultice."
+    - "The band turned back to hunt the [leucrotta](/npcs/#firwood-caller) and camped at the edge of the fog with a huge bonfire."
+    - "The leucrotta called in [Quinten Morton](/npcs/#quinten-morton)'s voice during the night. Dale and Dimble went to look and met it face to face. Dale hurt it badly and it ran."
+    - "In the morning they followed the blood to its den and found Quinten's remains."
+    - "They built a fire, sharpened stakes and dug in. As the fog closed around them, a little girl's voice called for help and wolves began to howl."
+  learned:
+    - "Quinten Morton is dead."
+    - "Freddy's sight will only last about a week without real treatment."
+    - "Jebridah says Old Olga is a hack, and that Young Yvonne is the real healer near [Willowmere](/places/#willowmere)."
+    - "Mending missionaries, bald and in red robes, are on the road that way."
+  gained:
+    - "Quinten's belt and knife."
+    - "A [Pearl of Power](/items/#pearl-of-power), still unclaimed."
+  opened:
+    - "Whose voice was the little girl's?"
+    - "Which healer is the real one?"
+  people: [jebridah, firwood-caller, quinten-morton]
+  places: [leucrottas-den]
+  items: [pearl-of-power]
+  mysteries: [second-voice, which-healer]
+
+- number: 7
+  title: "what the wolves were running from"
+  date: "11th Meltmonth, 400 AF"
+  recap: |-
+    Digging in at the leucrotta's den for the night turned out to be the right call. A wolf pack and the wounded leucrotta both converged on the band's position at once. The pack didn't survive the fight. The leucrotta did, barely, and fled north. In a lull, a familiar scouting ahead found strange boulders pouring fog into the forest, a direction nobody can explain yet.
+  happened:
+    - "A wolf pack led by a dire wolf reached the den first. The [leucrotta](/npcs/#firwood-caller) came after."
+    - "The dire wolf seemed to call a retreat. One wolf got away and the rest died."
+    - "Dale and Dimble both went down in the fight. Both got back up, limping."
+    - "In a lull, Kellen's familiar scouted north and found boulders with fog pouring out of them."
+    - "The leucrotta fled, nearly dead. The band let it go and stayed in the den."
+  learned:
+    - "The fog comes from the boulders north of the den."
+  opened:
+    - "What is under the boulders? *Answered in session 8.*"
+  people: [firwood-caller]
+  places: [leucrottas-den]
+  mysteries: [fog-boulders]
+
+- number: 8
+  title: "what the caller became"
+  date: "12th Meltmonth, 400 AF"
+  recap: |-
+    The leucrotta came back to its den to die, calling out in every voice it had ever stolen at once. Dale finished it with a blow over Freddy's shoulder and took the head for Coppervane. The band then went into the boulders, found worked stone and a stair underneath, and fought their way through twig blights that wouldn't stay dead until they were burned. Kellen drank from a glowing basin and saw more than he bargained for, then used it to disarm a flooded room's trap by touch. The water is draining, and the next door is right in front of them.
+  happened:
+    - "The [leucrotta](/npcs/#firwood-caller) came back to the den and called out in every voice it had stolen. Freddy missed. Dale killed it over Freddy's shoulder and took its head."
+    - "The band went to the boulders and found a stair down into a buried ruin."
+    - "They killed the twig blights in the first room. The blights got back up, so the band burned them."
+    - "Dimble searched the caved-in side room and came back with a scroll and about 11 gold."
+    - "Kellen drank from the glowing basin and saw hands sealing something in a hurry, a figure standing still, and the worn runes made whole. It left him exhausted."
+    - "In the flooded corridor Freddy stepped on a pressure plate and took a volley of darts. Dimble crossed by rope."
+    - "Kellen set the three underwater dials by touch, and the water began to drain."
+  learned:
+    - "The ruin was built by someone, and it's very old."
+    - "Kellen heard the word \"sealheart\" in the vision. *Explained in session 9.*"
+  gained:
+    - "The Firwood Caller's head."
+    - "[Rootbreaker](/items/#rootbreaker), the bronze axe from the corridor wall."
+    - "A scroll of Protection from Poison and about 11 gold."
+  opened:
+    - "Who was sealing what, and why the hurry?"
+    - "Why wouldn't the blights stay dead?"
+  people: [firwood-caller]
+  places: [leucrottas-den, ruin]
+  items: [rootbreaker]
+  mysteries: [basin, blights, sealheart-word, fog-boulders]
+
+- number: 9
+  title: "what the seal was holding"
+  date: "12th Meltmonth, 400 AF"
+  recap: |-
+    Outside the last door the band found a dead man clutching a warning to run, and a journal page that named a "Tallyman" and a woman called Vess, who had called the leucrotta here on purpose. Its last lines were in a shorthand nobody could read, though Dimble had seen it before at the Stitch and Bitch Collective. Kellen threw fire at the guardian inside before anyone else could decide, went down in the fight that followed, and lived with a ruined face. Freddy split the guardian open with one leap, and Kellen pulled a warm black stone off the dais it was guarding. On the way out, with the lantern and the stone in hand, they heard someone outside say that Vess had sent them, and that the Tallyman had to be the one to get what was inside.
+  happened:
+    - "The band found a [dead man](/npcs/#dead-man) outside the last door, with a note that read \"guardian beware. RUN!\" and a journal page."
+    - "Dimble read his scroll, Freddy blessed the band, and they went in. Kellen threw alchemist's fire at the guardian and woke it."
+    - "Kellen dropped to 0 hit points and nearly died. His face is badly scarred."
+    - "The guardian's shell cracked, and two suits of armor stood up. Dale destroyed one of them."
+    - "Freddy split the guardian open with a leaping critical smite."
+    - "Kellen pulled the [Sealheart](/items/#waypost-sealheart) out of the air above the dais."
+    - "They emptied the untouched side room and split the gold."
+    - "On the way out they heard a voice outside."
+  learned:
+    - "The dead man worked for someone called the [Tallyman](/mysteries/#tallyman), taking something out of [the ruin](/places/#ruin). Each trip widened a crack in it."
+    - "A woman called [Vess](/mysteries/#vess) brought the [leucrotta](/npcs/#firwood-caller) here on purpose."
+    - "The end of the journal is in a shorthand. Dimble has seen it at the [Stitch and Bitch Collective](/coppervane/#stitch-and-bitch)."
+    - "The voice outside said Vess had sent them, and that the Tallyman must be the one to get what's inside."
+  gained:
+    - "The Waypost Sealheart, for Kellen."
+    - "The [Waypost Lantern](/items/#waypost-lantern), for Dale."
+    - "175 gold in coin and 250 gold in gems. Kellen kept a pearl and a diamond for his spells."
+    - "The dead man's pack: alchemist's supplies, a second scroll of Protection from Poison, and a button tied in an odd knot."
+  opened:
+    - "Who are the Tallyman and Vess?"
+    - "What does \"nine found, three recovered, six still open\" mean?"
+    - "What does the shorthand say?"
+  people: [dead-man, voice-outside]
+  places: [ruin]
+  items: [waypost-sealheart, waypost-lantern, rootbreaker, scroll-protection-from-poison]
+  mysteries: [tallyman, vess, the-shorthand-and-the-knotted-button, nine-found, sealheart-word, fog-source]
+
+- number: 10
+  title: "what the Tallyman was owed"
+  date: "12th-13th Meltmonth, 400 AF"
+  recap: |-
+    The band stepped out to meet the crew coming up to the ruin and scared them off, until the questions started. Kellen didn't want anyone walking away with their faces, so nobody did. Dale's handaxe caught the last one running. One of them wore the colours from Jack O'Blades' camp; the other two had talked about Vess and the Tallyman. Back in Coppervane, Dunstan took the Firwood Caller's head, fed the band for free, announced a town party for the next night, and asked Dale if he was kin to Old Hob, Kimball Oakleaf. He was. Dunstan told him to come and see him. Kellen slept so deep that two slaps sent him out a window and then off the roof, and Dunstan woke him over the boiling head. The band went off to Old Yarrow's to get patched up, with the sawmill and the forge still to do.
+  happened:
+    - "The band stepped out and scared off the three men who had come up to [the ruin](/places/#ruin)."
+    - "The men asked too many questions on the way out. Kellen didn't want them leaving with the band's faces, so the band killed all three. Dale's handaxe caught the last one running."
+    - "They left the bodies and the handcart where they were and went home to Coppervane."
+    - "[Dunstan](/npcs/#dunstan-wray) took the [leucrotta](/npcs/#firwood-caller)'s head, fed and housed the band for free, and announced a party for the next night."
+    - "Dunstan asked Dale if he was related to Old Hob, Kimball Oakleaf. Dale said yes, and Dunstan asked him to come and see him."
+    - "Freddy slapped Kellen awake twice. Both times Kellen teleported in his sleep, once out of the window and once onto the roof, which he fell off."
+    - "The band went to [Old Yarrow's Herbs](/coppervane/#old-yarrows) to get patched up."
+  learned:
+    - "One of the three men wore the colours of [Jack O'Blades](/npcs/#jack-oblades)' camp."
+    - "The other two had talked about [Vess](/mysteries/#vess) and the [Tallyman](/mysteries/#tallyman)."
+    - "Dunstan knew Dale's great-grandfather."
+  gained:
+    - "A free night at the [Cracked Anvil](/coppervane/#cracked-anvil)."
+  opened:
+    - "Why were Jack's people on a Tallyman job?"
+    - "What does Dunstan have for Dale? *Answered in session 11.*"
+  people: [dunstan-wray, voice-outside]
+  places: [ruin, cracked-anvil, old-yarrows]
+  mysteries: [jacks-colours, tallyman, vess, dunstan-dale]
+
+- number: 11
+  title: "what Hob left behind"
+  date: "13th Meltmonth, 400 AF"
+  recap: |-
+    A day of errands in Coppervane, with a travelling bard named Pip Larkworth following the band everywhere. Perrin Hallow started on the band's board, four names and a crest but no band name yet, and the band handed Quinten Morton's last pay to his brothers along with his knife. Dimble and Dale sat with Corin Ashworth at the Forge shrine, Kellen asked questions at the Longshaft fence, and at Tillie Sparkwrench's workshop Kellen found her grandmother's old diagrams of the mine, with dismissive notes in the margins. Dunstan gave Dale his great-grandfather's journal and a wrapped glaive, and at dusk Freddy and Kellen looked over the rusted grate where the river comes out of the hill. Then the skull went up over the bar, and Pip stood on a bench to sing "The Ballad of Fearless Fred".
+  happened:
+    - "[Perrin Hallow](/npcs/#perrin-hallow) made the board for the skull, with four names and a crest. There's a space for the band's name."
+    - "The band shopped at [Greave & Daughters](/coppervane/#greave-and-daughters)."
+    - "At the [sawmill](/coppervane/#sawmill) they gave [Quinten](/npcs/#quinten-morton)'s belt, knife and last pay to his brothers, Peter and Chrisjin."
+    - "Dimble and Dale talked with [Corin Ashworth](/npcs/#corin-ashworth) at the [Shrine of the Forge](/coppervane/#shrine-of-the-forge)."
+    - "Kellen questioned the [watchman](/npcs/#longshaft-watchman) at the [Longshaft fence](/coppervane/#longshaft-fence), who told him to stay out."
+    - "Dimble helped [Tillie Sparkwrench](/npcs/#tillie-sparkwrench) improve her tremor gauge. Kellen stayed behind and went through her papers."
+    - "[Dunstan](/npcs/#dunstan-wray) gave Dale his great-grandfather's journal and glaive."
+    - "Freddy and Kellen looked over the [river grate](/coppervane/#river-grate) and started planning a way into the mine."
+    - "The skull went up over the bar, and [Pip Larkworth](/npcs/#pip-larkworth) stood up to sing \"The Ballad of Fearless Fred\"."
+  learned:
+    - "The mayor himself pays the men who watch the Longshaft. There have been strange lights and tremors there."
+    - "Tillie's grandmother was blamed for the explosion. Tillie has never got to the bottom of it."
+    - "Tillie's papers show three rooms of the mine: the Race Gate and Flush Race, the Coil Run and the Damper Chamber. They also say the river was turned into the mountain on purpose."
+    - "The knife belonged to the Mortons' great-aunt Celine, who told stories about fighting dragons."
+    - "The river grate is rusted stuck, but it has no lock."
+  gained:
+    - "[Bellows' Tooth](/items/#bellows-tooth) and [Hob's journal](/items/#hobs-journal), for Dale."
+    - "A [sunrod](/items/#sunrod), for Dimble."
+  opened:
+    - "What really happened in the Longshaft?"
+    - "Was Tillie's grandmother really to blame?"
+    - "Why was the river moved?"
+    - "What is the band called?"
+  people: [perrin-hallow, maren-coalgrave, morton-brothers, corin-ashworth, longshaft-watchman, tillie-sparkwrench, dunstan-wray, pip-larkworth]
+  places: [cracked-anvil, hallows-forge, greave-and-daughters, sawmill, shrine-of-the-forge, longshaft-fence, sparkwrenchs-workshop, river-grate]
+  items: [bellows-tooth, hobs-journal, sunrod]
+  mysteries: [longshaft, margin-notes, river, tremors, mayor-pays, dunstan-dale]

@@ -21,21 +21,21 @@ It is, by most accounts, a thin peace. It has held. That isn't the same as being
 Nobody agrees on what actually caused the Fracturing. Four explanations circulate, and which one a person believes usually says as much about their politics as their astronomy.
 
 <div class="card-grid">
-<div class="card">
+<div class="card" id="exhaustion-theory">
 <h3>The Exhaustion Theory</h3>
 <p>The moon was simply unstable, geologically, and it broke on its own. The most popular explanation, and the most comforting: nothing to fear, nothing to fix, nothing anyone could have prevented.</p>
 </div>
-<div class="card">
+<div class="card" id="collision-theory">
 <h3>The Collision Theory</h3>
 <p>Something struck it from outside. Has real physical evidence behind it, and a deeply unsettling implication: if something hit the Broken Daughter once, it could hit the Warden too.</p>
 </div>
-<div class="card">
+<div class="card" id="sacrifice-theory">
 <h3>The Sacrifice Theory</h3>
-<p>The moon gave itself, deliberately, and the fragments are a gift. This is the position of the Fragment Faithful, a genuine and widespread faith. Restoration, in this view, would be a rejection of that gift.</p>
+<p>The moon gave itself, deliberately, and the fragments are a gift. This is the position of the <a href="{{ '/factions/#fragment-faithful' | relative_url }}">Fragment Faithful</a>, a genuine and widespread faith. Restoration, in this view, would be a rejection of that gift.</p>
 </div>
-<div class="card">
+<div class="card" id="sealed-truth">
 <h3>The Sealed Truth</h3>
-<p>Something was sealed inside the moon, and the Fracturing let it out. Held by a small, chronically underfunded, and widely mocked scholarly faction called the Reclaimers. Nobody takes them very seriously.</p>
+<p>Something was sealed inside the moon, and the Fracturing let it out. Held by a small, chronically underfunded, and widely mocked scholarly faction called the <a href="{{ '/factions/#reclaimers' | relative_url }}">Reclaimers</a>. Nobody takes them very seriously.</p>
 </div>
 </div>
 

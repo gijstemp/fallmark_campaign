@@ -14,7 +14,7 @@ There are three recognized "usual" paths into the life, but other options are po
 
 - **Organic.** A few people survive something together, and keep going. They might lose someone and then gain another. The most celebrated origin story in every legend, for good reason: it's inefficient and occasionally fatal, but it produces the realest chemistry when it works.
 - **Mentor system.** A famous retired adventurer takes on a protégé. Being chosen this way is a real, early mark of credibility, though the mentor's name follows the new band around for a while, which cuts both ways.
-- **Guild offices.** Formal branches of the Adventurers' Guild found in most sizeable cities, offering training and contract access. Quality varies enormously: a capital's Guild office has real reach, a small-town one is closer to an organized noticeboard.
+- **Guild offices.** Formal branches of the <a href="{{ '/factions/#adventurers-guild' | relative_url }}">Adventurers' Guild</a> found in most sizeable cities, offering training and contract access. Quality varies enormously: a capital's Guild office has real reach, a small-town one is closer to an organized noticeboard.
 
 However your band actually came together is entirely your call at the table.
 
@@ -33,7 +33,7 @@ Nobody starts anywhere near the top. Nobody skips the small, unglamorous jobs ei
 
 ## Where you're starting
 
-Your band is forming in Coppervane, a small foothill town, not a big city. The jobs will be modest, personal, and local at first: the kind of work that reveals who your characters actually are before the stakes get complicated. The wider world (bigger cities, bigger names, bigger trouble) is coming. Just not on day one.
+Your band is forming in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>, a small foothill town, not a big city. The jobs will be modest, personal, and local at first: the kind of work that reveals who your characters actually are before the stakes get complicated. The wider world (bigger cities, bigger names, bigger trouble) is coming. Just not on day one.
 
 ## Making a name for yourselves
 

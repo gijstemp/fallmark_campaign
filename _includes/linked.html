@@ -1,0 +1,4 @@
+{%- comment -%} Markdown from a data file. Links written as [name](/npcs/#id) get the site's base path added. {%- endcomment -%}
+{%- capture base -%}href="{{ site.baseurl }}/{%- endcapture -%}
+{%- if include.inline -%}{%- assign out = include.text | markdownify | remove: '<p>' | remove: '</p>' | strip -%}{%- else -%}{%- assign out = include.text | markdownify | strip -%}{%- endif -%}
+{{ out | replace: 'href="/', base }}

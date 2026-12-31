@@ -1,0 +1,4 @@
+{% if include.list %}<h3>{{ include.title }}</h3>
+<ul>
+{% for f in include.list %}<li>{% include linked.html text=f inline=true %}</li>
+{% endfor %}</ul>{% endif %}

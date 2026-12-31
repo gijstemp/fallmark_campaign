@@ -1,0 +1,102 @@
+# Notable possessions, shown on /items/. Player-facing only: no mechanics until an item is identified,
+# and nothing one character is keeping to themselves.
+
+- id: sensory-link-ribbon
+  name: "A sensory-link ribbon"
+  note: "held by Dimble"
+  image: sensory-link-ribbon.jpg
+  alt: "A coiled, braided ribbon that shimmers in many colors"
+  width: 800
+  height: 1015
+  text: |-
+    Found in [Bee and Bramble](/npcs/#bee-and-bramble)'s stash at the [Furrow Farm](/places/#furrow-farm). Fey-made, no attunement needed. As an action, the wearer can share what they're currently seeing or hearing with one willing creature they can see, for up to a minute. Usable once per rest.
+
+- id: pixie-dust
+  name: "A jar of pixie dust"
+  note: "held by Dale Oakleaf, 5 charges"
+  image: jar-of-pixie-dust.jpg
+  alt: "A glass jar of glowing dust, sealed with red wax"
+  width: 800
+  height: 1015
+  text: |-
+    Traded fair and square with [Bee and Bramble](/npcs/#bee-and-bramble), in exchange for a hand-carved wooden pixie doll. As an action, a pinch sprinkled on a willing creature gives it a flying speed of 30 ft. for a minute. If they're still airborne when it ends, they float down instead of falling. Five pinches in the jar, no more once they're gone.
+
+- id: pearl-of-power
+  name: "A Pearl of Power"
+  note: "unclaimed, found at the leucrotta's den"
+  text: |-
+    Looted off an unluckier spellcaster who never made it out of that stretch of the Firwood either. Requires attunement by a spellcaster. Once attuned, an action regains one expended spell slot of 3rd level or lower. Usable once per dawn. Nobody's decided yet who's keeping it.
+
+- id: rootbreaker
+  name: "Rootbreaker"
+  note: "held by Freddy Flash, bronze handaxe"
+  image: rootbreaker.jpg
+  alt: "A green bronze handaxe with a bright edge and roots grown around the haft"
+  width: 800
+  height: 1015
+  text: |-
+    Pulled out of the wall in [the ruin](/places/#ruin)'s flooded corridor and identified by Kellen. Green with age everywhere except the edge, which is still bright. A magic handaxe, no attunement needed, so its hits count as magical. Against Constructs and Plants it deals an extra 1d6 Radiant damage on a hit.
+
+- id: waypost-sealheart
+  name: "The Waypost Sealheart"
+  note: "held by Kellen Riordan, attuned"
+  image: the-waypost-sealheart.jpg
+  alt: "A black, many-faceted stone with color moving inside it"
+  width: 800
+  height: 1015
+  text: |-
+    A fist-sized black stone with color moving under its facets, always warm. Kellen took it from the dais the guardian was protecting. Without attunement it does nothing. Once attuned:
+
+    You have Advantage on saves against being Restrained, Paralyzed or Petrified, and against anything that would banish, imprison or forcibly move you off your plane or location.
+
+    As an action, at will, you can sense the rough direction and distance (to the nearest mile) of the nearest other place like the one it came from. Only that there's a place, that way. Nothing about what's there.
+
+    Once every 30 days, as an action, you can target one creature you can see within 60 feet. It makes a DC 16 Charisma save. On a failure it's sealed in a shell of force for 1 hour, unable to act or be touched, until the shell is broken from outside (AC 18, 50 HP). On a success it takes 4d10 Force damage and is Restrained until the end of its next turn. Right after using this, you make a DC 15 Constitution save or gain a level of Exhaustion.
+
+- id: waypost-lantern
+  name: "The Waypost Lantern"
+  note: "held by Dale Oakleaf, not yet attuned"
+  image: the-waypost-lantern.jpg
+  alt: "A small hooded lantern of dark metal with a green-white flame"
+  width: 800
+  height: 1012
+  text: |-
+    A small hooded lantern of dark metal, found still burning in [the ruin](/places/#ruin)'s untouched side room. It needs no fuel and never smokes. Anyone can use it for bright light out to 30 feet and dim light 30 feet past that, and put it out or relight it as an action. Attuned and carrying it lit, you have Advantage on Survival checks to avoid getting lost in natural terrain, and the green-white flame slowly turns violet-blue within 500 feet of a fragment site or anywhere the Drift runs heavy.
+
+- id: scroll-protection-from-poison
+  name: "A scroll of Protection from Poison"
+  note: "in the dead man's pack"
+  text: |-
+    Rolled in an oilskin tube, never used. Only Dimble or Freddy can read it. Ends one poison on a creature, and for an hour gives it Advantage on saves against being Poisoned and Resistance to Poison damage. Dimble used the band's other copy before the guardian fight.
+
+- id: bellows-tooth
+  name: "Bellows' Tooth"
+  note: "held by Dale, attuned"
+  image: bellows-tooth.jpg
+  alt: "A glaive with a curved green metal blade and a row of holes along its spine"
+  width: 800
+  height: 1015
+  text: |-
+    Dale's great-grandfather Hob's glaive, from [Dunstan](/npcs/#dunstan-wray). An ash haft bound in green copper wire, and a blade that isn't steel: one curved plate of greenish metal with a row of round holes along the spine. It has never rusted or needed sharpening, and it stays a little warm. Swung hard, it ticks like a gear catching. Dale is attuned to it.
+
+    +1 to attack and damage rolls.
+
+    **The Tick Before the Bite.** Once per long rest, when you roll Initiative, you and every ally within 60 feet who can hear you get Advantage on that roll. The blade gives one loud, dry tick.
+
+    **The Back of the Blade.** Once per combat, you can strike with the back of the glaive as if you had the Topple weapon mastery: on a hit, the target makes a Constitution save (DC 8 + your attack's ability modifier + your Proficiency Bonus) or falls Prone.
+
+- id: hobs-journal
+  name: "Hob's journal"
+  note: "held by Dale"
+  image: hobs-campaign-journal.jpg
+  alt: "A worn leather journal tied shut, with a pencil in its spine"
+  width: 800
+  height: 1015
+  text: |-
+    Kimball "Old Hob" Oakleaf's journal, which [Dunstan](/npcs/#dunstan-wray) kept for decades and gave to Dale. Dale has been reading it and hasn't told anyone what's in it.
+
+- id: sunrod
+  name: "A sunrod"
+  note: "held by Dimble"
+  text: |-
+    From [Tillie Sparkwrench](/npcs/#tillie-sparkwrench), for helping with her tremor gauge. Strike it and it gives bright light for 30 feet and dim light for 30 more, for 4 hours.

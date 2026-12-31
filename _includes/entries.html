@@ -1,0 +1,4 @@
+{%- comment -%} Click-to-open list. entries = the list, kind = people / places / items / mysteries. {%- endcomment -%}
+<div class="entry-list">
+{% for x in include.entries %}{% include entry.html entry=x kind=include.kind %}
+{% endfor %}</div>

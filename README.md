@@ -46,16 +46,16 @@ Then visit `http://localhost:4000`. Entirely optional; GitHub will build and pub
 
 ## Updating after each session
 
-1. Open `sessions/index.md` and add a new `.session-entry` block above the HTML comment at the bottom, following the format shown in the comment. Keep recaps player-facing: no DM-only information (motives, secrets, or anything the party hasn't actually learned in-fiction).
-2. Edit any other page if the campaign has revealed something worth adding, such as a new region or a faction's public reputation shifting. Same rule: only what the *players* would reasonably know.
-3. Run the `unslop` skill (`.claude/skills/unslop/`) on whatever prose you just wrote or edited, before committing. Mandatory for every page on this site, not optional cleanup.
-4. Commit and push:
-   ```bash
-   git add -A
-   git commit -m "Add Session N recap"
-   git push
-   ```
-   GitHub rebuilds the live site automatically within a minute or two of the push.
+People, places, items, mysteries and sessions live in `_data/`, one YAML file each. The pages build themselves from those files, so you don't write any HTML.
+
+1. Add the session at the bottom of `_data/sessions.yml`, copying the shape of the one above it. `recap` is the short retelling. `happened`, `learned`, `gained` and `opened` are the dry facts that open when someone clicks the recap, one plain fact per line. `people`, `places`, `items` and `mysteries` list the ids involved. The site turns those into links on the session and "Seen in" links on every entry.
+2. Add or update entries in `people.yml`, `places.yml`, `items.yml` and `mysteries.yml`. The comment at the top of each file says what its fields do. A place with `area: coppervane` shows on the Coppervane page.
+3. Link the first mention of anything that has its own entry: `[Tillie](/npcs/#tillie-sparkwrench)`. Places in Coppervane use `/coppervane/#id`.
+4. Move the "Right now" box on `calendar/index.md` to the current date.
+5. Keep all of it player-facing: no DM-only information, and nothing one character is keeping from the others.
+6. Run the `unslop` skill on whatever prose you wrote. It's mandatory for every page on this site.
+7. Run `python3 tools/check.py`. It finds broken links, missing ids and duplicates.
+8. Commit and push. GitHub rebuilds the live site within a minute or two.
 
 ## Content boundary: what belongs on this site
 
@@ -66,25 +66,18 @@ Never add: BBEG identities or motives, adventure contents not yet run, hidden fa
 ## Structure
 
 ```
-player-site/
-├── _config.yml            site settings, nav menu
-├── _layouts/default.html  the one page template
-├── _includes/              head, nav, footer partials
-├── assets/css/style.css   the parchment theme (all hand-written, no external theme)
-├── assets/images/          world-map.jpg, coppervane-map.jpg (optimized web copies)
-├── index.md               -> /
-├── sessions/index.md      -> /sessions/    (grows after every session)
-├── npcs/index.md          -> /npcs/        (NPCs the party has actually met, grows after every session)
-├── coppervane/index.md    -> /coppervane/  (current home base, grows as the party explores it)
-├── mysteries/index.md     -> /mysteries/   (open questions the party has raised, written cryptically)
-├── world/index.md         -> /world/
-├── fracturing/index.md    -> /fracturing/
-├── peoples/index.md       -> /peoples/
-├── factions/index.md      -> /factions/
-├── gods/index.md          -> /gods/
-├── band-life/index.md     -> /band-life/
-├── table/index.md         -> /table/
-└── characters/index.md    -> /characters/
+_config.yml              site settings, nav menu
+_data/                   sessions, people, places, items, mysteries
+_layouts/default.html    the one page template
+_includes/               head, nav, footer, and the pieces that draw _data entries
+assets/css/style.css     the parchment theme, all hand-written
+assets/js/site.js        the menu, and opening an entry when a link points at it
+assets/images/           maps, moons, item pictures
+tools/check.py           link and data checker, not published
+index.md                 the home page
+sessions/ npcs/ items/ mysteries/ places/ coppervane/     built from _data
+world/ calendar/ fracturing/ peoples/ factions/ gods/     lore pages, plain Markdown
+band-life/ table/ characters/                             handbook pages, plain Markdown
 ```
 
 To add a brand-new top-level page, create `new-folder/index.md` with front matter (`layout: default`, a unique `nav_key`, `permalink: /new-folder/`, `title`), then add a matching entry to the `nav` list in `_config.yml`.
