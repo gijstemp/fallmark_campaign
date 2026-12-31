@@ -1,0 +1,14 @@
+# Clickable spots on the Coppervane map. `x` and `y` are the middle of the red dot on coppervane-map.jpg,
+# in percent of the picture. `row` is the line in the legend beside the map. If the map is redrawn, check these.
+# Only places with something to read about are here.
+- {row: 1, name: "The Longshaft fence", x: 33.70, y: 11.81, to: "/coppervane/#longshaft-fence"}
+- {row: 2, name: "The memorial wall", x: 63.80, y: 30.69, to: "/coppervane/#what-everyone-in-town-already-knows"}
+- {row: 3, name: "The Longshaft watchman", x: 46.25, y: 19.59, to: "/npcs/#longshaft-watchman"}
+- {row: 6, name: "The Cracked Anvil", x: 33.45, y: 52.69, to: "/coppervane/#cracked-anvil"}
+- {row: 7, name: "Hallow's Forge", x: 17.75, y: 61.39, to: "/coppervane/#hallows-forge"}
+- {row: 8, name: "The sawmill", x: 47.45, y: 66.34, to: "/coppervane/#sawmill"}
+- {row: 10, name: "Sparkwrench's workshop", x: 55.15, y: 50.71, to: "/coppervane/#sparkwrenchs-workshop"}
+- {row: 11, name: "Old Yarrow's Herbs", x: 55.60, y: 56.01, to: "/coppervane/#old-yarrows"}
+- {row: 12, name: "Greave & Daughters", x: 60.55, y: 45.47, to: "/coppervane/#greave-and-daughters"}
+- {row: 13, name: "The Shrine of the Forge", x: 32.10, y: 40.74, to: "/coppervane/#shrine-of-the-forge"}
+- {name: "The river grate", x: 48.85, y: 28.00, to: "/coppervane/#river-grate"}

@@ -8,6 +8,8 @@ subtitle: "The powers your band will work with, for, and sometimes against"
 
 Seven organizations shape the world your band will operate in. None of them are simply good or evil. They're institutions with real interests, and your band will end up owing favors to some and friction with others, often without meaning to.
 
+## The seven
+
 <div class="card-grid">
 
 <div class="card" id="adventurers-guild">

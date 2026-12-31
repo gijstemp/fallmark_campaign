@@ -1,5 +1,11 @@
-{%- comment -%} A map that opens full screen to zoom, pan and print. src, alt, caption, orientation (landscape or portrait). {%- endcomment -%}
-<figure class="map-frame">
+{%- comment -%} A map that opens full screen to zoom, pan and print. src, alt, caption, orientation (landscape or portrait).
+`pins` is optional: a list like _data/pins.yml. The legend row positions below match the A4 town map layout. {%- endcomment -%}
+<figure class="map-frame" id="map">
+<div class="map-sheet">
 <a class="map-open" href="{{ '/assets/images/' | append: include.src | relative_url }}" data-orientation="{{ include.orientation }}"><img src="{{ '/assets/images/' | append: include.src | relative_url }}" alt="{{ include.alt }}" width="{{ include.width }}" height="{{ include.height }}"><span class="map-hint">Open to zoom or print</span></a>
+{% if include.pins %}<div class="map-pins">{% for p in include.pins %}
+<a class="pin" href="{{ p.to | relative_url }}" title="{{ p.name | escape }}" aria-label="{{ p.name | escape }}, on the map" style="left:{{ p.x }}%;top:{{ p.y }}%"></a>{% if p.row %}{% assign y = p.row | minus: 1 | times: 5.32 | plus: 15.38 %}<a class="pin-row" href="{{ p.to | relative_url }}" tabindex="-1" aria-hidden="true" style="top:{{ y }}%"></a>{% endif %}{% endfor %}
+</div>{% endif %}
+</div>
 <figcaption class="map-caption">{{ include.caption }}</figcaption>
 </figure>

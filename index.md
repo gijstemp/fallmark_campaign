@@ -19,7 +19,7 @@ hide_title: true
 <div class="last-session">
 <h3><a href="{{ '/sessions/' | relative_url }}#session-{{ last.number }}">Session {{ last.number }}: {{ last.title }}</a></h3>
 <p>{% include linked.html text=last.recap inline=true %}</p>
-<p class="more"><a href="{{ '/sessions/' | relative_url }}#session-{{ last.number }}">See exactly what happened</a> <a href="{{ '/sessions/' | relative_url }}">All sessions</a></p>
+<p class="more"><a href="{{ '/sessions/' | relative_url }}#session-{{ last.number }}">See exactly what happened</a> <a href="{{ '/sessions/' | relative_url }}">All sessions</a> <a href="{{ '/timeline/' | relative_url }}">Timeline</a></p>
 </div>
 
 <div class="home-columns">

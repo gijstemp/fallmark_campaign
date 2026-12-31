@@ -62,6 +62,9 @@ nav:
       - key: calendar
         title: "The Calendar"
         url: "/calendar/"
+      - key: timeline
+        title: "Timeline"
+        url: "/timeline/"
       - key: fracturing
         title: "The Fracturing"
         url: "/fracturing/"

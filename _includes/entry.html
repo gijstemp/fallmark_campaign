@@ -8,6 +8,7 @@
 {% if e.image %}<img class="item-art" src="{{ '/assets/images/items/' | append: e.image | relative_url }}" alt="{{ e.alt }}" width="{{ e.width }}" height="{{ e.height }}" loading="lazy">{% endif %}
 {% include linked.html text=e.text %}
 {%- capture seen -%}{%- for s in site.data.sessions -%}{%- if s[include.kind] contains e.id or e.sessions contains s.number -%}<a href="{{ '/sessions/' | relative_url }}#session-{{ s.number }}">Session {{ s.number }}</a> {% endif -%}{%- endfor -%}{%- endcapture -%}
-{% if holder or seen != '' %}<p class="chips">{% if holder %}<span class="chips-label">Held by</span> <a href="{{ '/band/' | relative_url }}#{{ holder.id }}">{{ holder.name }}</a> {% endif %}{% if seen != '' %}<span class="chips-label">Seen in</span> {{ seen }}{% endif %}</p>{% endif %}
+{%- capture here -%}{{ page.url }}#{{ e.id }}{%- endcapture -%}{%- assign pin = site.data.pins | where: "to", here | first -%}
+{% if holder or seen != '' or pin %}<p class="chips">{% if holder %}<span class="chips-label">Held by</span> <a href="{{ '/band/' | relative_url }}#{{ holder.id }}">{{ holder.name }}</a> {% endif %}{% if pin %}<span class="chips-label">On the map</span> <a href="{{ '/coppervane/#map' | relative_url }}">{% if pin.row %}Number {{ pin.row }}{% else %}Labeled{% endif %}</a> {% endif %}{% if seen != '' %}<span class="chips-label">Seen in</span> {{ seen }}{% endif %}</p>{% endif %}
 </div>
 </details>

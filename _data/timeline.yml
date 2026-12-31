@@ -1,0 +1,72 @@
+# The timeline page. Player-facing only.
+# `days` is the campaign, one entry per in-world day, oldest first. `day` is the date in Meltmonth or whichever `month`.
+# `ahead` is dates the band knows are coming. Take one out once it has passed.
+# `history` is what anyone in Fallmark knows about the past.
+days:
+  - day: 8
+    month: "Meltmonth"
+    weekday: "Toilday"
+    sessions: [1]
+    events:
+      - "The band forms and clears [Ashgrove Mill](/places/#ashgrove-mill)."
+      - "Something calls out of the Firwood on the ride home."
+  - day: 9
+    month: "Meltmonth"
+    weekday: "Hingeday"
+    sessions: [2, 3]
+    events:
+      - "The search for [Quinten Morton](/npcs/#quinten-morton) leads to the [Furrow Farm](/places/#furrow-farm)."
+      - "A night in the hay turns up two pixies, [Bee and Bramble](/npcs/#bee-and-bramble). The band sleeps in a fey glade."
+  - day: 10
+    month: "Meltmonth"
+    weekday: "Reckonday"
+    sessions: [3, 4, 5, 6]
+    events:
+      - "Ambushed, then marched to [Jack O'Blades](/npcs/#jack-oblades)' camp. The band beats [Boris Tuskbreaker](/npcs/#boris-tuskbreaker) and walks out owing a debt."
+      - "[Wren Ashfoot](/npcs/#wren-ashfoot) warns them off a Waking. They fight it anyway, and Freddy is blinded."
+      - "[Jebridah](/npcs/#jebridah) gives him some sight back. That night the [Firwood Caller](/npcs/#firwood-caller) comes to the fire."
+  - day: 11
+    month: "Meltmonth"
+    weekday: "Marketday"
+    sessions: [6, 7]
+    events:
+      - "Quinten is found dead in the [leucrotta's den](/places/#leucrottas-den)."
+      - "The band digs in and holds the den against a wolf pack and the Caller."
+  - day: 12
+    month: "Meltmonth"
+    weekday: "Restday"
+    sessions: [8, 9, 10]
+    events:
+      - "Dale kills the Firwood Caller."
+      - "Down into [the ruin](/places/#ruin). The guardian falls and Kellen takes the [Sealheart](/items/#waypost-sealheart)."
+      - "Three men come up to the ruin. None of them leave."
+  - day: 13
+    month: "Meltmonth"
+    weekday: "Kindleday"
+    sessions: [10, 11]
+    events:
+      - "A day of errands in [Coppervane](/coppervane/). Dale gets his great-grandfather's [journal](/items/#hobs-journal) and [glaive](/items/#bellows-tooth)."
+      - "The skull goes up over the bar at the [Cracked Anvil](/coppervane/#cracked-anvil), and the party starts."
+ahead:
+  - when: "15th Meltmonth"
+    text: "Firstsail, the biggest celebration of the year in the Deepwater Archipelago."
+  - when: "About the 17th"
+    text: "Jebridah's poultice stops working, and [Freddy's eyes](/jobs/#freddys-eyes) go dark again."
+  - when: "20th Greenmonth"
+    text: "The Solstice of Green."
+history:
+  - when: "0 AF"
+    name: "The Fracturing"
+    text: "The Broken Daughter comes apart in four minutes, and pieces of it strike Fallmark. Every date since is counted from [that night](/fracturing/)."
+  - when: "1 to about 60 AF"
+    name: "The Fragment Wars"
+    text: "Sixty years of fighting over what the fragments left behind. They end because everyone is exhausted."
+  - when: "About 200 AF"
+    name: "The Adventurers' Guild"
+    text: "Retired bands, merchants and noble houses found [the Guild](/factions/)."
+  - when: "About 360 AF"
+    name: "The Longshaft disaster"
+    text: "A gnomish device goes off in [Coppervane](/coppervane/#what-everyone-in-town-already-knows)'s mine and kills forty-seven people. The mine has been shut ever since."
+  - when: "400 AF"
+    name: "Now"
+    text: "Four strangers take a job at a mill."

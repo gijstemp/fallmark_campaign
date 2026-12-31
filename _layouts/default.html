@@ -4,10 +4,11 @@
   {% include head.html %}
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to the page</a>
   <div class="page-frame">
     {% include nav.html %}
 
-    <main class="content">
+    <main class="content" id="main" tabindex="-1">
       <div class="content-inner">
         {% if page.title and page.hide_title != true %}
           <header class="page-header">

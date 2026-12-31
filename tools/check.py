@@ -10,7 +10,7 @@ sessions = load('sessions')
 home = {'people': '/npcs/', 'items': '/items/', 'mysteries': '/mysteries/', 'places': '/places/',
         'jobs': '/jobs/', 'band': '/band/'}
 
-targets = {'/'}
+targets = {'/', '/coppervane/#what-everyone-in-town-already-knows'}
 for f in glob.glob('*/index.md') + ['index.md']:
     t = open(f, encoding='utf-8').read()
     page = re.search(r'^permalink: (\S+)', t, re.M)[1]
@@ -35,11 +35,18 @@ for i, s in enumerate(sessions, 1):
         for x in s.get(kind, []):
             if x not in {e['id'] for e in data[kind]}: bad.append(f'session {i}: {kind} has no id "{x}"')
 
+extra = load('timeline')
+for d in extra['days']:
+    for n in d['sessions']:
+        if n > len(sessions): bad.append(f'timeline, {d["month"]} {d["day"]}: there is no session {n}')
+told = {n for d in extra['days'] for n in d['sessions']}
+bad += [f'timeline: session {s["number"]} is missing' for s in sessions if s['number'] not in told]
+
 links = 0
 for f in glob.glob('_data/*.yml') + glob.glob('*/index.md') + ['index.md']:
     t = open(f, encoding='utf-8').read()
     t = re.sub(r'^\s*#.*$', '', t, flags=re.M) if f.endswith('.yml') else t
-    for u in re.findall(r'\]\((/[^)]*)\)', t) + re.findall(r"'(/[^']*)' \| relative_url", t):
+    for u in re.findall(r'\]\((/[^)]*)\)', t) + re.findall(r'to: "(/[^"]*)"', t) + re.findall(r"'(/[^']*)' \| relative_url", t):
         if u.startswith('/assets/'): continue
         links += 1
         if u not in targets: bad.append(f'{f}: broken link {u}')

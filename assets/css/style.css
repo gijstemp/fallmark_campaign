@@ -311,8 +311,8 @@ html:not(.js) .has-dropdown:focus-within .dropdown {
     max-height: calc(100vh - 4.5rem);
     overflow-y: auto;
   }
-  .js .nav-bar { padding: 0.4rem 0; margin-bottom: 0.6rem; }
-  .js .nav-toggle { margin: 0 auto; box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45); }
+  .js .nav-bar { display: flex; justify-content: center; gap: 0.6rem; padding: 0.4rem 0; margin-bottom: 0.6rem; }
+  .js .nav-toggle { margin: 0; box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45); }
   .site-nav ul { flex-direction: column; }
   .site-nav a { text-align: center; border-bottom: 1px solid var(--rule); }
 
@@ -731,15 +731,82 @@ figure.map-frame { margin: 2rem 0; }
 .map-tools button:focus-visible { outline-color: var(--gold-light); }
 .map-scroll { flex: 1; min-height: 0; overflow: auto; cursor: grab; }
 .map-scroll.dragging { cursor: grabbing; }
-.map-scroll img { display: block; max-width: none; margin: 0 auto; border: 0; box-shadow: none; }
+.map-scroll .map-sheet { margin: 0 auto; }
+.map-scroll img { display: block; width: 100%; height: 100%; max-width: none; margin: 0; border: 0; box-shadow: none; }
+
+
+/* ---- Skip link and search ---- */
+
+.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 60; padding: 0.6rem 1rem; background: var(--parchment-panel); color: var(--red); }
+.skip-link:focus { top: 0.5rem; }
+#main:focus { outline: none; }
+
+.search-open { display: none; }
+.js .search-open { display: flex; align-items: center; justify-content: center; position: absolute; right: 0.4rem; top: 3px; bottom: 3px; z-index: 1; width: 44px; padding: 0; border: 0; background: none; color: var(--ink-soft); cursor: pointer; }
+.js .search-open[hidden] { display: none; }
+.search-open:hover { color: var(--red); }
+@media (max-width: 720px) {
+  .js .search-open { position: static; color: var(--ink); width: 46px; height: auto; border: 1px solid var(--gold); background: var(--parchment-panel); box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45); }
+}
+
+.search { width: min(44rem, calc(100vw - 1.5rem)); max-height: 82vh; margin: 7vh auto auto; padding: 1.2rem 1.4rem; border: 1px solid var(--gold); background: var(--parchment-panel); color: var(--ink); font-family: var(--font-body); }
+.search[open] { display: flex; flex-direction: column; }
+.search::backdrop, .map-view::backdrop { background: rgba(8, 11, 24, 0.75); }
+.search-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.search-bar label { width: 100%; font: 600 1.05rem var(--font-heading); color: var(--red); }
+.search-bar input { flex: 1; min-width: 0; min-height: 44px; padding: 0 0.8rem; border: 1px solid var(--gold); border-radius: 0; background: #fffdf6; color: var(--ink); font: 1.1rem var(--font-body); }
+.search-bar input::placeholder { color: #6d5a42; opacity: 1; }
+.search-bar button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--gold); background: none; color: var(--ink); font: 600 0.95rem var(--font-heading); cursor: pointer; }
+.search-count { margin: 0.6rem 0 0.2rem; min-height: 1.6em; color: var(--ink-soft); font-style: italic; }
+.search-results { margin: 0; padding: 0; list-style: none; overflow-y: auto; }
+.search-results li { margin: 0; padding: 0.6rem 0.2rem; border-top: 1px solid var(--rule); }
+.search-results a { font-size: 1.1rem; }
+.search-results p { margin: 0; line-height: 1.4; }
+.search-results mark { background: #f3dc9c; color: inherit; }
+
+/* ---- Spots on the map ---- */
+
+.map-sheet { position: relative; }
+.pin, .pin-row { position: absolute; border: 2px solid transparent; }
+.pin { width: 3%; aspect-ratio: 1; min-width: 24px; transform: translate(-50%, -50%); border-radius: 50%; }
+.pin-row { left: 74.2%; width: 22.8%; height: 4.6%; transform: translateY(-50%); }
+.pin:hover, .pin-row:hover, .pin:focus-visible { border-color: var(--red-bright); background: rgba(248, 226, 160, 0.35); }
+.map-frame .map-hint { right: auto; left: 0.6rem; }
+.map-scroll .pin { min-width: 0; }
+@media (max-width: 720px) { .map-frame > .map-sheet > .map-pins { display: none; } }
+
+/* ---- Timeline ---- */
+
+.timeline { list-style: none; margin: 1.2rem 0 0; padding: 0 0 0 1.6rem; border-left: 2px solid var(--gold); }
+.timeline li { position: relative; margin: 0 0 1.4rem; }
+.timeline li::before { content: ""; position: absolute; left: calc(-1.6rem - 7px); top: 0.55rem; width: 12px; height: 12px; border-radius: 50%; background: var(--red); border: 2px solid var(--parchment-panel); }
+.timeline h3 { margin: 0 0 0.2rem; }
+.timeline p { margin: 0 0 0.35rem; }
+.timeline-when { color: var(--gold-text); font-style: italic; }
+.dates { margin: 1rem 0; }
+.dates div { display: flex; gap: 1.2rem; padding: 0.4rem 0; border-bottom: 1px solid var(--rule); }
+.dates dt { flex: 0 0 9.5rem; color: var(--gold-text); font-weight: 600; }
+.dates dd { margin: 0; }
+
+/* ---- Printing ---- */
 
 @media print {
   .map-view::backdrop { background: none; }
-  .nav-bar, .pager, .toc, .map-hint { display: none; }
+  .skip-link, .site-banner, .nav-bar, .pager, .toc, .map-hint, .map-pins, .site-footer, .ornament, .session-cue, .search { display: none !important; }
+  html:not(.print-map) body { background: #fff; color: #000; font-size: 11pt; line-height: 1.4; }
+  html:not(.print-map) .page-frame { max-width: none; margin: 0; padding: 0; }
+  .content, .content-inner { margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+  .content-inner::before { display: none; }
+  .content-inner > p::first-letter { float: none !important; font: inherit !important; color: inherit !important; padding: 0 !important; margin: 0 !important; }
+  .content-inner a { color: inherit; text-decoration: none; }
+  .content-inner h1, .content-inner h2, .content-inner h3, summary { break-after: avoid; }
+  .entry, .card, .timeline li, .facts li, tr { break-inside: avoid; }
+  .entry > summary::after, .entry > summary::before { display: none; }
   html.print-map .page-frame { display: none; }
   html.print-map, html.print-map body { background: none; margin: 0; }
   html.print-map .map-tools { display: none; }
   html.print-map .map-view { position: static; width: 100%; height: 100vh; background: none; }
   html.print-map .map-scroll { overflow: visible; }
+  html.print-map .map-scroll .map-sheet { width: 100% !important; height: 100vh !important; }
   html.print-map .map-scroll img { width: 100% !important; height: 100vh !important; object-fit: contain; }
 }
