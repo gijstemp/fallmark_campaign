@@ -1,13 +1,6 @@
 # Work, debts and loose ends, shown on /jobs/. Open ones also show on the home page.
 # `kind` is job, debt or loose end. `state` is open or done. `sessions` lists where it came up.
 # Player-facing only: what the band was asked, promised or owes. Never what's really going on.
-- id: willowmere-job
-  name: "Help for Willowmere"
-  kind: job
-  state: open
-  text: |-
-    A runner came to Coppervane asking for outside help for [Willowmere](/places/#willowmere), about a day away. Livestock is missing, an orchard is blighted, and an infant has been stolen. The reeve's own men went to look and haven't reported back.
-
 - id: jacks-debt
   name: "What you owe Jack O'Blades"
   kind: debt

@@ -118,7 +118,7 @@
   area: beyond
   group: "Ahead, Not Yet Visited"
   text: |-
-    A farming village roughly a day out, where a runner arrived in Coppervane asking for outside help: missing livestock, a blighted orchard, and a stolen infant. The reeve's own men went to investigate and haven't reported back. The band hasn't reached it yet.
+    A farming village roughly a day out. Two healers live near it, Old Olga and Young Yvonne, and the band has heard different things about which of them is [the real one](/mysteries/#which-healer). The band hasn't been there yet.
 
 - id: hollowick
   name: "Hollowick"
