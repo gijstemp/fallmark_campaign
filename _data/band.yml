@@ -1,0 +1,41 @@
+# The player characters, shown on /band/. Public: only what the whole table has seen or heard in play.
+# No backstory a character hasn't shared, and no players' names. Items come from `holder` in items.yml.
+- id: dale
+  name: "Dale Oakleaf"
+  build: "Human fighter, Battle Master"
+  level: 3
+  text: |-
+    Worked the Firwood's logging camps before this, and fights with a long blade and a handaxe. He killed the [Firwood Caller](/npcs/#firwood-caller) and carried its head home. His great-grandfather was Kimball "Old Hob" Oakleaf, who ran with a band and left a dragon story behind him.
+  marks:
+    - "Didn't let the pixies' magic in, so he's the only one who didn't grow two inches."
+
+- id: dimble
+  name: "Dimble"
+  build: "Deep gnome druid, Circle of Spores"
+  level: 3
+  text: |-
+    Grew up underground and will happily tell you how it works. Tore a choker off a ceiling, went undercover as a chicken, and has the ear of [Agnes Thistlewood](/npcs/#agnes-thistlewood) at the [Stitch and Bitch Collective](/coppervane/#stitch-and-bitch).
+  marks:
+    - "Two inches taller since the fey glade."
+
+- id: freddy
+  name: "Freddy Flash"
+  build: "Human paladin, Oath of Glory"
+  level: 3
+  text: |-
+    Wavy blonde hair, a mustache, and no doubt at all about how good he is. He swore his oath in the middle of a fight, and he split the ruin's guardian open with one leap. [Pip Larkworth](/npcs/#pip-larkworth) has written a song about him.
+  marks:
+    - "[Jack O'Blades](/npcs/#jack-oblades) cut off his ring finger."
+    - "An owlbear blinded him. [Jebridah](/npcs/#jebridah)'s poultice gave some sight back, but it won't last."
+    - "Two inches taller since the fey glade."
+
+- id: kellen
+  name: "Kellen Riordan"
+  build: "Human wizard, Conjuration"
+  level: 3
+  text: |-
+    Speaks Sylvan, asks a lot of questions, and touches things first. His familiar is usually a ferret. He drank from the basin in [the ruin](/places/#ruin), and he took the [Sealheart](/items/#waypost-sealheart) out of the air.
+  marks:
+    - "His face was badly scarred in the guardian fight. Strangers are harder to persuade and easier to scare."
+    - "Teleports in his sleep if slapped."
+    - "Two inches taller since the fey glade."

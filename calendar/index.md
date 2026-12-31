@@ -8,12 +8,17 @@ subtitle: "Twelve months, six-day weeks, two moons, and where you are right now"
 
 <div class="callout">
 <div class="callout-title">Right now</div>
-It's <strong>Toilday, the 14th of Meltmonth, 400 AF</strong>. The band set out on the 8th, early spring, snow already melting and the roads clear. Six days of story time later, they've outrun <a href="{{ '/places/#bandit-camp' | relative_url }}">a bandit camp</a> and a wolf pack, killed <a href="{{ '/npcs/#firwood-caller' | relative_url }}">a leucrotta</a>, been <a href="{{ '/places/#ruin' | relative_url }}">underground</a> and back, and <a href="{{ '/sessions/#session-11' | relative_url }}">had a party thrown for them</a> in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>.
+It's <strong>{{ site.data.now.date }}</strong>. The band set out on the 8th of Meltmonth, early spring, snow already melting and the roads clear. Since then they've outrun <a href="{{ '/places/#bandit-camp' | relative_url }}">a bandit camp</a> and a wolf pack, killed <a href="{{ '/npcs/#firwood-caller' | relative_url }}">a leucrotta</a>, been <a href="{{ '/places/#ruin' | relative_url }}">underground</a> and back, and <a href="{{ '/sessions/#session-11' | relative_url }}">had a party thrown for them</a> in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>.
 </div>
 
 Fallmark runs on the **Common Reckoning**, a calendar a consortium of Central Plains city-states put together in the early post-Fracturing period so trade and governance would have one shared dating system. It's used almost everywhere now, though plenty of cultures keep their own traditional calendars alongside it for religious or cultural purposes.
 
 The year has 360 days: twelve months, thirty days each. It drifts against the actual solar year by about five days a century, a flaw the consortium acknowledged, promised to fix, and never got around to. Astronomers mind. Nobody else really notices.
+
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
 
 ## The week
 

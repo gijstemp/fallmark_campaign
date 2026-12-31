@@ -8,6 +8,11 @@ subtitle: "What it actually means to be adventurers in this world"
 
 In Eluamahina, adventuring isn't a strange or marginal career. It's a recognized trade with its own culture, gossip, and pecking order, closer to how a legendary knight's household or a master guild company gets talked about than anything modern. Bands earn their name the old way: through witnessed deeds, word of mouth, and the songs and stories that outlast the deed itself.
 
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
+
 ## How bands form
 
 There are three recognized "usual" paths into the life, but other options are possible:
@@ -31,9 +36,9 @@ Your band's public name (what innkeepers know, what clients expect, what the rum
 
 Nobody starts anywhere near the top. Nobody skips the small, unglamorous jobs either. Every legendary band did a hundred things that never made it into any song before they were legendary.
 
-## Where you're starting
+## Where you started
 
-Your band is forming in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>, a small foothill town, not a big city. The jobs will be modest, personal, and local at first: the kind of work that reveals who your characters actually are before the stakes get complicated. The wider world (bigger cities, bigger names, bigger trouble) is coming. Just not on day one.
+Your band formed in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>, a small foothill town, not a big city. The first jobs were modest, personal, and local. See <a href="{{ '/band/' | relative_url }}">The Band</a> for where your name stands now. The wider world, with its bigger cities, bigger names and bigger trouble, is still out there.
 
 ## Making a name for yourselves
 

@@ -1,0 +1,11 @@
+{%- comment -%} Previous and next page, in menu order. {%- endcomment -%}
+{%- capture flat -%}{%- for item in site.nav -%}{%- if item.children -%}{%- for c in item.children -%}{{ c.key }}|{{ c.title }}|{{ c.url }};{%- endfor -%}{%- elsif item.key != 'home' -%}{{ item.key }}|{{ item.title }}|{{ item.url }};{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- assign pages = flat | split: ';' -%}
+{%- assign prev = nil -%}{%- assign next = nil -%}{%- assign last = nil -%}{%- assign found = false -%}
+{%- for p in pages -%}{%- assign f = p | split: '|' -%}{%- if found and next == nil -%}{%- assign next = f -%}{%- endif -%}{%- if f[0] == page.nav_key -%}{%- assign found = true -%}{%- assign prev = last -%}{%- endif -%}{%- assign last = f -%}{%- endfor -%}
+{%- if found %}
+<nav class="pager" aria-label="Previous and next page">
+{% if prev %}<a class="pager-prev" href="{{ prev[2] | relative_url }}"><span>Previous</span>{{ prev[1] }}</a>{% endif %}
+{% if next %}<a class="pager-next" href="{{ next[2] | relative_url }}"><span>Next</span>{{ next[1] }}</a>{% endif %}
+</nav>
+{% endif -%}

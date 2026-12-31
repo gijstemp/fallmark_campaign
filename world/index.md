@@ -8,10 +8,12 @@ subtitle: "Eluamahina, at a glance"
 
 As far as anyone knows, Eluamahina has one continent. That's Fallmark, with a scattering of islands off its coast that belong to it as much culturally as geographically. It's large enough that crossing it corner to corner takes the better part of two months on foot, even on good roads. Nobody actually makes that trip. Real journeys follow the roads and rivers between the places that matter.
 
-<div class="map-frame">
-  <img src="{{ '/assets/images/world-map.jpg' | relative_url }}" alt="Map of Fallmark">
-  <p class="map-caption">Fallmark, as it's currently mapped. New locations get added as the party finds them.</p>
-</div>
+{% include map.html src="world-map.jpg" alt="Map of Fallmark" width="1800" height="1990" orientation="portrait" caption="Fallmark, as it's currently mapped. New locations get added as the party finds them." %}
+
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
 
 ## The sky
 
@@ -46,8 +48,8 @@ Every fiefdom is finding its own answer to this. Lord Edran Ashfield is the most
 
 Your own home fiefdom, the Fellstone March, is held by House Varn, a well-liked, unremarkable family who've governed lightly for generations. Coppervane hasn't felt any real pressure from this yet. Lately, though, there's been a new face or two in town, earnest traveling preachers of a faith called the Mending, and a few of the older folk have started muttering about it. Ask your DM if you want your character to have an opinion on any of this already.
 
-## Your story starts small
+## Your story started small
 
-You won't begin in a great capital city. Your band forms in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>, a modest timber-and-trade town in the Central Plains, hard against the Ironpeak's western foothills. It's the kind of place with one real tavern, a handful of shops, and a population who all know each other's business, which means, for better or worse, they'll know yours too before long.
+It didn't begin in a great capital city. Your band formed in <a href="{{ '/coppervane/' | relative_url }}">Coppervane</a>, a modest timber-and-trade town in the Central Plains, hard against the Ironpeak's western foothills. It's the kind of place with one real tavern, a handful of shops, and a population who all know each other's business, which means, for better or worse, they know yours too.
 
-The wider world (its great cities, its powerful factions, its oldest mysteries) is out there waiting. You'll get to it. Everyone starts somewhere smaller.
+The wider world (its great cities, its powerful factions, its oldest mysteries) is out there waiting.

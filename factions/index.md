@@ -49,4 +49,4 @@ Seven organizations shape the world your band will operate in. None of them are 
 
 ## How this actually plays out
 
-You won't need to pick a side at Session Zero, and you probably shouldn't try to. Most bands work within the Guild's system without thinking too hard about who benefits from it. Reputation, contracts, and relationships with these factions build slowly, through the work you actually do, not through a declaration made before you've set foot in the world.
+You don't need to pick a side. Most bands work within the Guild's system without thinking too hard about who benefits from it. Reputation, contracts, and relationships with these factions build slowly, through the work you actually do.

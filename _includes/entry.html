@@ -1,10 +1,13 @@
 {%- assign e = include.entry -%}
+{%- assign holder = site.data.band | where: "id", e.holder | first -%}
+{%- if e.holder == nil -%}{%- assign holder = nil -%}{%- endif -%}
+{%- capture note -%}{%- if holder -%}held by {{ holder.name | split: ' ' | first }}{%- endif -%}{%- if e.note -%}{%- if holder -%}, {% endif -%}{{ e.note }}{%- endif -%}{%- if e.session -%}{%- if e.note -%}, {% endif -%}Session {{ e.session }}{%- if e.answered and e.answered != e.session -%}, answered in Session {{ e.answered }}{%- endif -%}{%- endif -%}{%- endcapture -%}
 <details class="entry" id="{{ e.id }}">
-<summary><span class="entry-name">{{ e.name }}</span>{% if e.note %} <span class="entry-note">{{ e.note }}</span>{% endif %}{% if e.answered and e.answered != e.session %} <span class="entry-note">Session {{ e.session }}, answered in Session {{ e.answered }}</span>{% elsif e.session %} <span class="entry-note">Session {{ e.session }}</span>{% endif %}</summary>
+<summary><span class="entry-name">{{ e.name }}</span>{% if note != '' %} <span class="entry-note">{{ note }}</span>{% endif %} {% include tag.html of=e kind=include.kind %}</summary>
 <div class="entry-body">
 {% if e.image %}<img class="item-art" src="{{ '/assets/images/items/' | append: e.image | relative_url }}" alt="{{ e.alt }}" width="{{ e.width }}" height="{{ e.height }}" loading="lazy">{% endif %}
 {% include linked.html text=e.text %}
-{%- capture seen -%}{%- for s in site.data.sessions -%}{%- if s[include.kind] contains e.id -%}<a href="{{ '/sessions/' | relative_url }}#session-{{ s.number }}">Session {{ s.number }}</a> {% endif -%}{%- endfor -%}{%- endcapture -%}
-{% if seen != '' %}<p class="chips"><span class="chips-label">Seen in</span> {{ seen }}</p>{% endif %}
+{%- capture seen -%}{%- for s in site.data.sessions -%}{%- if s[include.kind] contains e.id or e.sessions contains s.number -%}<a href="{{ '/sessions/' | relative_url }}#session-{{ s.number }}">Session {{ s.number }}</a> {% endif -%}{%- endfor -%}{%- endcapture -%}
+{% if holder or seen != '' %}<p class="chips">{% if holder %}<span class="chips-label">Held by</span> <a href="{{ '/band/' | relative_url }}#{{ holder.id }}">{{ holder.name }}</a> {% endif %}{% if seen != '' %}<span class="chips-label">Seen in</span> {{ seen }}{% endif %}</p>{% endif %}
 </div>
 </details>

@@ -2,23 +2,28 @@
 layout: default
 nav_key: characters
 permalink: /characters/
-title: "Character Creation"
-subtitle: "Practical notes for building your character"
+title: "New Players"
+subtitle: "How to join a campaign that's already moving"
 ---
 
-This page will fill in further after Session Zero. For now, here's what's already settled.
+Joining us, or replacing a character who didn't make it? This is what you need to build someone new. For the world itself, start with [The World]({{ '/world/' | relative_url }}) and [The Fracturing]({{ '/fracturing/' | relative_url }}). For the story so far, read the [sessions]({{ '/sessions/' | relative_url }}).
+
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
 
 ## Starting point
 
-Your character is part of a newly formed band starting out in Coppervane, a small Central Plains trade town (see [The World]({{ '/world/' | relative_url }})). Levels 1-4 are about establishing who your character actually is before the stakes get complicated: small, personal, local jobs rather than world-shaking ones. Build a character who makes sense doing that kind of work.
+The band started out in [Coppervane]({{ '/coppervane/' | relative_url }}), a small Central Plains trade town, and still works out of it. Levels 1-4 are about establishing who your character actually is before the stakes get complicated: small, personal, local jobs rather than world-shaking ones. Build a character who makes sense doing that kind of work.
 
-You'll start at level 1. Leveling up isn't tied to a strict XP count, it happens whenever the story's earned it, and expect that to move quickly early on.
+The band began at level 1 and is level 3 now. Ask me what level you'd come in at. Leveling up isn't tied to a strict XP count, it happens whenever the story's earned it.
 
 ## Ruleset notes
 
 - We're using the 2024 ("5.5e") weapon mastery properties.
-- A few specific character-build choices from a previous campaign are intentionally being left out this time. The exact list is still being finalized and will be confirmed at Session Zero rather than guessed at here.
-- Lasting injuries and exhaustion (see [Table Expectations]({{ '/table/' | relative_url }})) are staying in, rather than a full heal on every long rest.
+- A few specific character-build choices from a previous campaign are intentionally being left out this time. Ask me for the list before you commit to a build.
+- Lasting injuries and exhaustion (see [House Rules]({{ '/table/' | relative_url }})) are staying in, rather than a full heal on every long rest.
 
 ## Source material
 
@@ -45,13 +50,13 @@ Fallmark's noble houses run on a hybrid inheritance system, worth knowing if you
 - The catch: because younger children have something real to lose, parents hold real, exercised leverage over what their non-inheriting children are "allowed" to do with their lives. Disinheritance is a genuine threat in this world, not an empty one, and everyone born into a noble family grows up knowing it. Whether a parent can actually make it stick without real legal cause is a separate, murkier question your DM can help you play with.
 - Titles use German/Austrian-style names rather than English ones, in descending order: Kaiser/Kaiserin (Emperor), König/Königin (King), Erzherzog/Erzherzogin (Archduke), Herzog/Herzogin (Duke), Fürst/Fürstin (Prince, sovereign), Graf/Gräfin (Count), Freiherr/Freifrau (Baron), Ritter (Knight, a rank of service rather than inherited land).
 
-If you want to play a noble-born character (heir, spare, disowned, or otherwise), this is a great thing to bring to Session Zero: where does your family sit in that hierarchy, what would you actually inherit if nothing changed, and what's the specific line your family would draw that gets you cut off?
+If you want to play a noble-born character (heir, spare, disowned, or otherwise), tell me early. Where does your family sit in that hierarchy, what would you actually inherit if nothing changed, and what's the specific line your family would draw that gets you cut off?
 
 ## Backstory development
 
-A good backstory does two things: it gives you a reason to be out here doing this, and it gives me material to build your character into the world with. A few things to think through before Session Zero.
+A good backstory does two things: it gives you a reason to be out here doing this, and it gives me material to build your character into the world with. A few things to think through first.
 
-Motivation and purpose. Your character needs a real reason to adventure. We'll settle the details together at Session Zero, but come in with a few ideas already in mind: what does your character want to achieve, protect, or find?
+Motivation and purpose. Your character needs a real reason to adventure. We'll settle the details together, but come with a few ideas. What does your character want to achieve, protect, or find?
 
 Character arc. Think about how you'd like your character to grow over the campaign. What experiences do they need? What are they afraid of, or hoping for? Is there anything you'd specifically rather avoid? Bring these ideas and we'll weave them into the story, though what actually happens won't always go the way you pictured it.
 
@@ -63,10 +68,10 @@ Pick up to three experiences, skills, or bits of knowledge from your backstory t
 
 ## Bringing it to the table
 
-The most useful thing to bring to Session Zero isn't a finished character sheet. It's a clear sense of:
+The most useful thing to bring isn't a finished character sheet. It's a clear sense of:
 
 - Who your character is and what they want.
 - Why they'd be doing this kind of work at all.
-- Whether you have any early ideas for how your character might know, or come to know, the rest of the band.
+- How your character might know, or come to meet, [the band]({{ '/band/' | relative_url }}).
 
-We'll build the mechanical details together once everyone's concepts are on the table. That's usually when the best ideas about the party's actual chemistry show up anyway.
+We'll build the mechanical details together after that.

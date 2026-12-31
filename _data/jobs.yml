@@ -1,0 +1,73 @@
+# Work, debts and loose ends, shown on /jobs/. Open ones also show on the home page.
+# `kind` is job, debt or loose end. `state` is open or done. `sessions` lists where it came up.
+# Player-facing only: what the band was asked, promised or owes. Never what's really going on.
+- id: willowmere-job
+  name: "Help for Willowmere"
+  kind: job
+  state: open
+  text: |-
+    A runner came to Coppervane asking for outside help for [Willowmere](/places/#willowmere), about a day away. Livestock is missing, an orchard is blighted, and an infant has been stolen. The reeve's own men went to look and haven't reported back.
+
+- id: jacks-debt
+  name: "What you owe Jack O'Blades"
+  kind: debt
+  state: open
+  sessions: [4]
+  text: |-
+    The band turned down a place in [Jack](/npcs/#jack-oblades)'s company, and he let them walk. He says they owe him, and he'll collect when he likes. Since then the band has killed a man wearing his colours.
+
+- id: freddys-eyes
+  name: "Freddy's eyes"
+  kind: loose end
+  state: open
+  sessions: [5, 6]
+  text: |-
+    [Jebridah](/npcs/#jebridah) gave Freddy some sight back around the 10th of Meltmonth and said it wouldn't hold past a week. He needs a real healer. The two names the band has are Old Olga and Young Yvonne, both out near [Willowmere](/places/#willowmere).
+
+- id: into-the-longshaft
+  name: "A way into the Longshaft"
+  kind: loose end
+  state: open
+  sessions: [11]
+  text: |-
+    Freddy and Kellen looked over the [river grate](/coppervane/#river-grate) and started planning a break-in. It's rusted stuck, but it has no lock. The [watchman](/npcs/#longshaft-watchman) has already told Kellen to stay out.
+
+- id: aldens-chickens
+  name: "Tell Alden about his chickens"
+  kind: loose end
+  state: open
+  sessions: [2, 3]
+  text: |-
+    The band found out what happened to [Alden Furrow](/npcs/#alden-furrow)'s chickens and left without telling him, or asking for their pay. [Bee and Bramble](/npcs/#bee-and-bramble) were going to bring the birds back one at a time, smallest first.
+
+- id: band-name
+  name: "Pick a name"
+  kind: loose end
+  state: open
+  sessions: [10, 11]
+  text: |-
+    The board under the skull has four names, a crest, and a space. [Perrin Hallow](/npcs/#perrin-hallow) is still waiting to hear what goes in it.
+
+- id: mill-job
+  name: "Clear Ashgrove Mill"
+  kind: job
+  state: done
+  sessions: [1]
+  text: |-
+    [Della Ashgrove](/npcs/#della-ashgrove)'s job at [the mill](/places/#ashgrove-mill). The wheel turns again. Paid 18 copper and a good dinner.
+
+- id: missing-logger
+  name: "Find Quinten Morton"
+  kind: job
+  state: done
+  sessions: [2, 6, 11]
+  text: |-
+    [Maren Coalgrave](/npcs/#maren-coalgrave) asked the band to find her missing logger, and it settled their unpaid rooms at the [Cracked Anvil](/coppervane/#cracked-anvil). They found [Quinten](/npcs/#quinten-morton) dead, and gave his belt, knife and last pay to [his brothers](/npcs/#morton-brothers).
+
+- id: caller-hunt
+  name: "Hunt the Firwood Caller"
+  kind: job
+  state: done
+  sessions: [5, 6, 7, 8, 10]
+  text: |-
+    Nobody hired them for this one. The [Caller](/npcs/#firwood-caller) is dead, and its skull hangs over the bar at the [Cracked Anvil](/coppervane/#cracked-anvil).

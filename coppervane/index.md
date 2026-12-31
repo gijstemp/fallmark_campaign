@@ -8,10 +8,7 @@ subtitle: "Home base, for now"
 
 Coppervane is a foothill trade town hard against [the Firwood]({{ '/places/' | relative_url }}), where the forest gives way to the Ironpeak's western slopes. About fourteen hundred people live here: mostly human, with a real dwarven trade presence and a small, locally famous community of gnomish artificers. Most of the town works the Firwood's logging camps, runs the sawmill, or handles the caravan traffic moving ore and timber toward the mountain passes.
 
-<div class="map-frame">
-  <img src="{{ '/assets/images/coppervane-map.jpg' | relative_url }}" alt="Map of Coppervane">
-  <p class="map-caption">Coppervane as you've seen it so far. More gets marked as you actually visit it.</p>
-</div>
+{% include map.html src="coppervane-map.jpg" alt="Map of Coppervane" width="2000" height="1414" orientation="landscape" caption="Coppervane as you've seen it so far. More gets marked as you actually visit it." %}
 
 ## What everyone in town already knows
 

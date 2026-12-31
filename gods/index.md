@@ -12,6 +12,11 @@ They're better understood as ten fundamental forces: patterns old enough and vas
 
 What they do have is responsiveness, not to prayer as a request, but to genuine alignment. A life lived in deep harmony with one of these forces creates a kind of resonance the force responds to, and that response is what every culture in the world calls divine favor, answered prayer, or a cleric's power.
 
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
+
 ## Every faith is real
 
 Here's the part that surprises most outsiders: every culture that has ever developed sincere devotion to one of these forces has been sincerely *right*, even when their names and rituals for it look nothing alike. Two communities on opposite ends of the continent, worshipping under completely different names, can be genuinely connected to the exact same force. That huge variety of religious practice across Fallmark comes from different peoples describing the same ten things in the only languages available to them, not from different peoples worshipping different gods.

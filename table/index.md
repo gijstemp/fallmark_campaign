@@ -2,11 +2,11 @@
 layout: default
 nav_key: table
 permalink: /table/
-title: "Table Expectations"
+title: "House Rules"
 subtitle: "The tone we're playing, and how the table actually runs"
 ---
 
-This came directly out of the pre-Session-Zero survey. This is what you told me you wanted, reflected back so we're all working from the same page.
+The tone comes from the survey you filled in before the campaign started. The house rules are below it.
 
 <div class="callout">
 <div class="callout-title">The tone</div>
@@ -21,9 +21,14 @@ This came directly out of the pre-Session-Zero survey. This is what you told me 
 
 None of this is about making the game miserable. It's the opposite of softening; you asked for a world with real teeth, and that's what we're building.
 
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
+
 ## A few house rules
 
-These are mostly carried over from the last campaign. They worked, so we're keeping them. Full mechanics for anything unfamiliar will get walked through properly at Session Zero.
+These are mostly carried over from the last campaign. They worked, so we're keeping them. If one of them is unclear, ask.
 
 ### Rolls and checks
 
@@ -53,8 +58,4 @@ These are mostly carried over from the last campaign. They worked, so we're keep
 - **Magic item identification.** Magic items don't identify themselves the moment you pick them up. You'll need to cast *Identify*, or spend time experimenting with the item, to learn what it actually does.
 - **Weapon mastery.** We're using the 2024 ("5.5e") weapon mastery properties.
 
-A couple of specific character-build choices from the last campaign are intentionally being left out this time. The exact list will be confirmed at Session Zero rather than guessed at here.
-
-## Coming into Session Zero
-
-Come with a character concept, not necessarily a finished character. Mechanical details are easy to lock down once we're all in the room together. What's more useful to bring: a sense of who your character is, why they'd end up adventuring, and (if you already have thoughts) how they might connect to the other characters at the table.
+A couple of specific character-build choices from the last campaign are intentionally being left out this time. Ask me for the list before you build a new character.

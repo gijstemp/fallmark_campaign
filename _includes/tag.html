@@ -1,0 +1,9 @@
+{%- assign x = include.of -%}
+{%- if include.kind == 'mysteries' -%}{%- if x.answered -%}<span class="tag tag-good">Solved</span>{%- else -%}<span class="tag tag-open">Open</span>{%- endif -%}
+{%- elsif include.kind == 'jobs' -%}{%- if x.state == 'done' -%}<span class="tag tag-good">Done</span>{%- elsif x.kind == 'debt' -%}<span class="tag tag-bad">Debt</span>{%- elsif x.kind == 'job' -%}<span class="tag tag-open">Job</span>{%- else -%}<span class="tag tag-quiet">Loose end</span>{%- endif -%}
+{%- elsif x.status == 'dead' -%}<span class="tag tag-bad">Dead</span>
+{%- elsif x.status == 'unmet' -%}<span class="tag tag-quiet">Not yet met</span>
+{%- elsif x.status == 'attuned' -%}<span class="tag tag-good">Attuned</span>
+{%- elsif x.status == 'unattuned' -%}<span class="tag tag-quiet">Not attuned</span>
+{%- elsif x.status == 'unclaimed' -%}<span class="tag tag-open">Unclaimed</span>
+{%- endif -%}

@@ -51,7 +51,7 @@ People, places, items, mysteries and sessions live in `_data/`, one YAML file ea
 1. Add the session at the bottom of `_data/sessions.yml`, copying the shape of the one above it. `recap` is the short retelling. `happened`, `learned`, `gained` and `opened` are the dry facts that open when someone clicks the recap, one plain fact per line. `people`, `places`, `items` and `mysteries` list the ids involved. The site turns those into links on the session and "Seen in" links on every entry.
 2. Add or update entries in `people.yml`, `places.yml`, `items.yml` and `mysteries.yml`. The comment at the top of each file says what its fields do. A place with `area: coppervane` shows on the Coppervane page.
 3. Link the first mention of anything that has its own entry: `[Tillie](/npcs/#tillie-sparkwrench)`. Places in Coppervane use `/coppervane/#id`.
-4. Move the "Right now" box on `calendar/index.md` to the current date.
+4. Update `_data/now.yml` (date and where the band is), `jobs.yml` (work, debts, loose ends) and `band.yml` (level, lasting marks). The home page takes its date, last session, open jobs and newest mysteries from the data, so it needs no editing.
 5. Keep all of it player-facing: no DM-only information, and nothing one character is keeping from the others.
 6. Run the `unslop` skill on whatever prose you wrote. It's mandatory for every page on this site.
 7. Run `python3 tools/check.py`. It finds broken links, missing ids and duplicates.
@@ -67,15 +67,15 @@ Never add: BBEG identities or motives, adventure contents not yet run, hidden fa
 
 ```
 _config.yml              site settings, nav menu
-_data/                   sessions, people, places, items, mysteries
+_data/                   sessions, people, places, items, mysteries, band, jobs, now
 _layouts/default.html    the one page template
 _includes/               head, nav, footer, and the pieces that draw _data entries
 assets/css/style.css     the parchment theme, all hand-written
-assets/js/site.js        the menu, and opening an entry when a link points at it
+assets/js/site.js        the menu, the map viewer, and opening an entry when a link points at it
 assets/images/           maps, moons, item pictures
 tools/check.py           link and data checker, not published
 index.md                 the home page
-sessions/ npcs/ items/ mysteries/ places/ coppervane/     built from _data
+sessions/ npcs/ items/ mysteries/ places/ coppervane/ band/ jobs/     built from _data
 world/ calendar/ fracturing/ peoples/ factions/ gods/     lore pages, plain Markdown
 band-life/ table/ characters/                             handbook pages, plain Markdown
 ```

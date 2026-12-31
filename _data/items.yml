@@ -1,49 +1,54 @@
 # Notable possessions, shown on /items/. Player-facing only: no mechanics until an item is identified,
-# and nothing one character is keeping to themselves.
+# and nothing one character is keeping to themselves. `holder` is an id from band.yml and also lists the
+# item on that character's entry. `status` is attuned, unattuned (needs it, isn't yet) or unclaimed.
 
 - id: sensory-link-ribbon
   name: "A sensory-link ribbon"
-  note: "held by Dimble"
   image: sensory-link-ribbon.jpg
   alt: "A coiled, braided ribbon that shimmers in many colors"
   width: 800
   height: 1015
+  holder: dimble
   text: |-
     Found in [Bee and Bramble](/npcs/#bee-and-bramble)'s stash at the [Furrow Farm](/places/#furrow-farm). Fey-made, no attunement needed. As an action, the wearer can share what they're currently seeing or hearing with one willing creature they can see, for up to a minute. Usable once per rest.
 
 - id: pixie-dust
   name: "A jar of pixie dust"
-  note: "held by Dale Oakleaf, 5 charges"
   image: jar-of-pixie-dust.jpg
   alt: "A glass jar of glowing dust, sealed with red wax"
   width: 800
   height: 1015
+  note: "5 charges"
+  holder: dale
   text: |-
     Traded fair and square with [Bee and Bramble](/npcs/#bee-and-bramble), in exchange for a hand-carved wooden pixie doll. As an action, a pinch sprinkled on a willing creature gives it a flying speed of 30 ft. for a minute. If they're still airborne when it ends, they float down instead of falling. Five pinches in the jar, no more once they're gone.
 
 - id: pearl-of-power
   name: "A Pearl of Power"
-  note: "unclaimed, found at the leucrotta's den"
+  note: "found at the leucrotta's den"
+  status: unclaimed
   text: |-
     Looted off an unluckier spellcaster who never made it out of that stretch of the Firwood either. Requires attunement by a spellcaster. Once attuned, an action regains one expended spell slot of 3rd level or lower. Usable once per dawn. Nobody's decided yet who's keeping it.
 
 - id: rootbreaker
   name: "Rootbreaker"
-  note: "held by Freddy Flash, bronze handaxe"
   image: rootbreaker.jpg
   alt: "A green bronze handaxe with a bright edge and roots grown around the haft"
   width: 800
   height: 1015
+  note: "bronze handaxe"
+  holder: freddy
   text: |-
     Pulled out of the wall in [the ruin](/places/#ruin)'s flooded corridor and identified by Kellen. Green with age everywhere except the edge, which is still bright. A magic handaxe, no attunement needed, so its hits count as magical. Against Constructs and Plants it deals an extra 1d6 Radiant damage on a hit.
 
 - id: waypost-sealheart
   name: "The Waypost Sealheart"
-  note: "held by Kellen Riordan, attuned"
   image: the-waypost-sealheart.jpg
   alt: "A black, many-faceted stone with color moving inside it"
   width: 800
   height: 1015
+  holder: kellen
+  status: attuned
   text: |-
     A fist-sized black stone with color moving under its facets, always warm. Kellen took it from the dais the guardian was protecting. Without attunement it does nothing. Once attuned:
 
@@ -55,11 +60,12 @@
 
 - id: waypost-lantern
   name: "The Waypost Lantern"
-  note: "held by Dale Oakleaf, not yet attuned"
   image: the-waypost-lantern.jpg
   alt: "A small hooded lantern of dark metal with a green-white flame"
   width: 800
   height: 1012
+  holder: dale
+  status: unattuned
   text: |-
     A small hooded lantern of dark metal, found still burning in [the ruin](/places/#ruin)'s untouched side room. It needs no fuel and never smokes. Anyone can use it for bright light out to 30 feet and dim light 30 feet past that, and put it out or relight it as an action. Attuned and carrying it lit, you have Advantage on Survival checks to avoid getting lost in natural terrain, and the green-white flame slowly turns violet-blue within 500 feet of a fragment site or anywhere the Drift runs heavy.
 
@@ -71,11 +77,13 @@
 
 - id: bellows-tooth
   name: "Bellows' Tooth"
-  note: "held by Dale, attuned"
   image: bellows-tooth.jpg
   alt: "A glaive with a curved green metal blade and a row of holes along its spine"
   width: 800
   height: 1015
+  note: "glaive"
+  holder: dale
+  status: attuned
   text: |-
     Dale's great-grandfather Hob's glaive, from [Dunstan](/npcs/#dunstan-wray). An ash haft bound in green copper wire, and a blade that isn't steel: one curved plate of greenish metal with a row of round holes along the spine. It has never rusted or needed sharpening, and it stays a little warm. Swung hard, it ticks like a gear catching. Dale is attuned to it.
 
@@ -87,16 +95,16 @@
 
 - id: hobs-journal
   name: "Hob's journal"
-  note: "held by Dale"
   image: hobs-campaign-journal.jpg
   alt: "A worn leather journal tied shut, with a pencil in its spine"
   width: 800
   height: 1015
+  holder: dale
   text: |-
     Kimball "Old Hob" Oakleaf's journal, which [Dunstan](/npcs/#dunstan-wray) kept for decades and gave to Dale. Dale has been reading it and hasn't told anyone what's in it.
 
 - id: sunrod
   name: "A sunrod"
-  note: "held by Dimble"
+  holder: dimble
   text: |-
     From [Tillie Sparkwrench](/npcs/#tillie-sparkwrench), for helping with her tremor gauge. Strike it and it gives bright light for 30 feet and dim light for 30 more, for 4 hours.

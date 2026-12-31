@@ -1,0 +1,5 @@
+{%- comment -%} A map that opens full screen to zoom, pan and print. src, alt, caption, orientation (landscape or portrait). {%- endcomment -%}
+<figure class="map-frame">
+<a class="map-open" href="{{ '/assets/images/' | append: include.src | relative_url }}" data-orientation="{{ include.orientation }}"><img src="{{ '/assets/images/' | append: include.src | relative_url }}" alt="{{ include.alt }}" width="{{ include.width }}" height="{{ include.height }}"><span class="map-hint">Open to zoom or print</span></a>
+<figcaption class="map-caption">{{ include.caption }}</figcaption>
+</figure>

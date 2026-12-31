@@ -10,6 +10,11 @@ Four hundred years ago, in a single night, the smaller moon, the Broken Daughter
 
 Five great fragments survived intact enough to reshape entire regions when they landed: the Verdant Interior's forest, the Ironpeak's jagged peaks, the Central Plains' fertile heart, the Deepwater Archipelago's scattered islands, and Crown Mountain itself, standing alone at the continent's center. Dozens of smaller fragments scattered everywhere else, some beautiful, some ruined, some still fought over.
 
+<nav class="toc" aria-label="On this page" markdown="1">
+* On this page
+{:toc}
+</nav>
+
 ## The Fragment Wars
 
 Nobody went to war over the Fracturing itself. They went to war over what it left behind: suddenly precious land, suddenly valuable resources, borders that used to make sense and stopped making sense overnight. Sixty brutal years followed, ending not in victory for anyone but in exhaustion. The peace that came after has held for two hundred years, built on agreements that everyone who actually signed them is long dead.

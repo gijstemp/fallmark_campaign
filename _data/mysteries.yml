@@ -1,5 +1,5 @@
 # Open questions, shown on /mysteries/. `session` is when it came up. Once it's solved, add
-# `answered: <session>` and set the group to "Figured Out, Eventually".
+# `answered: <session>` and set the group to "Figured Out, Eventually". The Open or Solved tag follows from that.
 
 - id: millrace
   name: "The millrace that ran too far"

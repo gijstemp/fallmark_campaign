@@ -5,9 +5,10 @@ import glob, re, sys, yaml
 
 bad = []
 load = lambda n: yaml.safe_load(open(f'_data/{n}.yml', encoding='utf-8'))
-data = {n: load(n) for n in ('people', 'places', 'items', 'mysteries')}
+data = {n: load(n) for n in ('people', 'places', 'items', 'mysteries', 'jobs', 'band')}
 sessions = load('sessions')
-home = {'people': '/npcs/', 'items': '/items/', 'mysteries': '/mysteries/', 'places': '/places/'}
+home = {'people': '/npcs/', 'items': '/items/', 'mysteries': '/mysteries/', 'places': '/places/',
+        'jobs': '/jobs/', 'band': '/band/'}
 
 targets = {'/'}
 for f in glob.glob('*/index.md') + ['index.md']:
@@ -21,7 +22,11 @@ for kind, entries in data.items():
     for e in entries:
         for field in ('id', 'name', 'text'):
             if not e.get(field): bad.append(f'{kind}/{e.get("id")}: no {field}')
+        if e.get('holder') and e['holder'] not in {b['id'] for b in data['band']}: bad.append(f'{kind}/{e["id"]}: no one called "{e["holder"]}" in band.yml')
+        for n in e.get('sessions', []):
+            if n > len(sessions): bad.append(f'{kind}/{e["id"]}: there is no session {n}')
         targets.add(('/coppervane/' if e.get('area') == 'coppervane' else home[kind]) + '#' + e['id'])
+targets.add('/band-life/#the-reputation-ladder')
 for i, s in enumerate(sessions, 1):
     if s['number'] != i: bad.append(f'sessions: expected session {i}, found {s["number"]}')
     targets.add(f'/sessions/#session-{s["number"]}')

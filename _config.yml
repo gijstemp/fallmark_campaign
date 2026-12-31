@@ -8,6 +8,7 @@ url: "https://gijstemp.github.io"
 
 markdown: kramdown
 kramdown:
+  toc_levels: 2..3
   input: GFM
   syntax_highlighter: rouge
 
@@ -22,29 +23,38 @@ nav:
   - key: home
     title: "Home"
     url: "/"
-  - key: chronicle
-    title: "The Story So Far"
+  - key: sessions
+    title: "Sessions"
+    url: "/sessions/"
+  - key: party
+    title: "The Band"
     children:
-      - key: sessions
-        title: "Session Recaps"
-        url: "/sessions/"
+      - key: band
+        title: "Who You Are"
+        url: "/band/"
+      - key: jobs
+        title: "Jobs and Debts"
+        url: "/jobs/"
+      - key: items
+        title: "Notable Possessions"
+        url: "/items/"
+  - key: npcs
+    title: "People"
+    url: "/npcs/"
+  - key: where
+    title: "Places"
+    children:
       - key: coppervane
         title: "Coppervane"
         url: "/coppervane/"
       - key: places
-        title: "Places You've Been"
+        title: "Beyond Coppervane"
         url: "/places/"
-      - key: npcs
-        title: "People You've Met"
-        url: "/npcs/"
-      - key: items
-        title: "Notable Possessions"
-        url: "/items/"
-      - key: mysteries
-        title: "Mysteries"
-        url: "/mysteries/"
+  - key: mysteries
+    title: "Mysteries"
+    url: "/mysteries/"
   - key: lore
-    title: "Worldbuilding & Lore"
+    title: "World"
     children:
       - key: world
         title: "The World"
@@ -56,7 +66,7 @@ nav:
         title: "The Fracturing"
         url: "/fracturing/"
       - key: peoples
-        title: "Peoples of Eluamahina"
+        title: "Peoples"
         url: "/peoples/"
       - key: factions
         title: "Factions"
@@ -64,17 +74,17 @@ nav:
       - key: gods
         title: "The Unnamed"
         url: "/gods/"
-  - key: handbook
-    title: "Player's Handbook"
+  - key: rules
+    title: "Rules"
     children:
+      - key: table
+        title: "House Rules"
+        url: "/table/"
       - key: band-life
         title: "Life as a Band"
         url: "/band-life/"
-      - key: table
-        title: "Table Expectations"
-        url: "/table/"
       - key: characters
-        title: "Character Creation"
+        title: "New Players"
         url: "/characters/"
 
 defaults:
