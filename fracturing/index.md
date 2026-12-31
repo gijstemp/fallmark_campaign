@@ -17,7 +17,7 @@ Five great fragments survived intact enough to reshape entire regions when they 
 
 ## The Fragment Wars
 
-Nobody went to war over the Fracturing itself. They went to war over what it left behind: suddenly precious land, suddenly valuable resources, borders that used to make sense and stopped making sense overnight. Sixty brutal years followed, ending not in victory for anyone but in exhaustion. The peace that came after has held for two hundred years, built on agreements that everyone who actually signed them is long dead.
+Nobody went to war over the Fracturing itself. They went to war over what it left behind: suddenly precious land, suddenly valuable resources, borders that used to make sense and stopped making sense overnight. Sixty brutal years followed, ending not in victory for anyone but in exhaustion. Truces were made and broken for another hundred and forty years. The peace that finally stuck was signed around 200 AF. It has held for two hundred years, and everyone who signed it is long dead.
 
 It is, by most accounts, a thin peace. It has held. That isn't the same as being solid.
 
