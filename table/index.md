@@ -52,6 +52,37 @@ These are mostly carried over from the last campaign. They worked, so we're keep
 - **Excursion resting.** We're using a specific variant resting system rather than vanilla short and long rests. It worked well before, and we're keeping it. One addition: outside somewhere genuinely safe, making camp isn't automatic. Someone rolls Survival to actually secure the site before a rest counts in full.
 - **A limiter on certain "safety net" spells.** Spells like *Goodberry* or *Tiny Hut* that would otherwise fully remove a survival pressure get a small built-in limiter, similar to how Guidance works. Exact details still to be confirmed at the table.
 
+### Sprinting and chases
+
+- **Sprint.** Anyone can take this action, in a chase or in an ordinary fight. You move up to three times your speed straight away, on top of your normal move. At 30 ft. speed that's 120 ft. in one turn. You can do it once a turn, and if you can fly or swim you pick which speed to use.
+- **What it costs.** At the end of every turn you sprinted, make a DC 15 Constitution save. Fail and you gain a level of exhaustion. Ten minutes of doing nothing clears all the exhaustion you got from sprinting.
+- **Hazards.** When you sprint during a chase, something gets in your way first. I roll for what it is and you make a check or a save to deal with it. Do well and you often gain ground.
+- **Distance.** We count real feet, so a fast character is fast. You track your own position and I track everyone else's.
+- **Getting away.** Whoever is running escapes once nobody on the other side has seen them for three rounds in a row. If you lose sight of someone, use the Search action to find them again.
+
+### Exploring dungeons
+
+In a dungeon I count time in stretches of ten minutes. Each stretch, everyone picks one activity and we go round the table. Small things like lighting a torch, opening a door or drinking a potion don't use it up. Time matters, because the longer you're inside, the likelier it is that something finds you.
+
+| Activity | What you need | What it does |
+|---|---|---|
+| Cast a spell | A ritual, or a spell that takes 10 minutes | You cast it. Longer spells take several stretches. |
+| Help out | Proficiency in the skill or tool | One creature within reach gets advantage on its ability checks. |
+| Interact | Nothing | You read, clear rubble or work out a strange device. It may take a check. |
+| Keep watch | A clear view, and your hearing | Nothing you can see surprises the group. If a fight starts, you get a reaction before your first turn to make one attack, Dash, Dodge, Hide, cast a cantrip or use a magic item. |
+| Loot everything | You can see and hear clearly | You collect everything that isn't hidden or that you've already found. |
+| Move quietly | Proficiency in Stealth | Creatures need a Perception check to notice you, against 8 + your Dexterity modifier + your proficiency bonus. Expertise counts that bonus twice. |
+| Search an area | You can see and hear clearly | You check a small room, or up to 50 ft. across, with Perception or Investigation. You find everything hidden at or below your result. |
+| Take your time | Nothing | You spend the ten minutes on one action and count the first d20 as a 20. Add 5 if you'd have had advantage. |
+
+Got another idea for your ten minutes? Say it and we'll work it out.
+
+Before you go in, settle a few things as a group:
+
+- your marching order
+- who carries the light, and who can see in the dark
+- who goes first in small fights
+
 ### Character and world
 
 - **I know a guy.** Every now and then (when it makes sense and per the DM's discretion), you can announce that your character knows somebody who can help with whatever's happening right now. That NPC has to make sense for your backstory and the situation, but once you name them, they're real: a permanent part of the world and campaign from that point on.
